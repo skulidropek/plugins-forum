@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T09:55:36.620Z",
-  "count": 148,
+  "generated_at": "2026-11-29T09:59:02.521Z",
+  "count": 150,
   "repositories": [
     "13dasd123/Rust-School-Plugins",
     "13dasd123/RustPluginsDumpWithAI",
@@ -21,6 +21,8 @@
     "Feverr92/WarriorShop",
     "Feverr92/kits",
     "Flash-Ticker/NoPowerXmasLights",
+    "FtuoilXelrash/OxidePack",
+    "FtuoilXelrash/RaidableShelters",
     "FtuoilXelrash/rBumShacks",
     "Hamunaptra77/Rust-ServerManager",
     "Hamunaptra77/uMods",
