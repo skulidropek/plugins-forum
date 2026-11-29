@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T20:54:12.120Z",
+  "generated_at": "2026-11-29T06:26:06.896Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1525,
+  "count": 1526,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -573,6 +573,7 @@
     "Swishhyy/Anti-Offline",
     "Swishhyy/Night-Zombies",
     "Swishhyy/RZombies-Reworked",
+    "Swishhyy/Swishhyys-Rust-Plugins",
     "TGWA0/BetterLoot-UMod",
     "TGWA0/NoDecay",
     "TGWA0/RustPluginTemplate",

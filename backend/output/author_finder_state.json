@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-27T20:54:12.120Z",
-  "current_author_index": 0,
+  "last_updated": "2026-11-29T06:26:06.896Z",
+  "current_author_index": 112,
   "processed_authors": {
     "djimbou92": {
       "last_processed": "2026-11-22T14:22:20.593Z",
@@ -1796,8 +1796,8 @@
       "success": true
     },
     "Swishhyy": {
-      "last_processed": "2026-11-22T06:04:18.572Z",
-      "repositories_found": 2,
+      "last_processed": "2026-11-29T06:26:06.895Z",
+      "repositories_found": 3,
       "success": true
     },
     "atlasrustservers": {
@@ -4211,6 +4211,7 @@
     "Swishhyy/RZombies-Reworked",
     "SeesAll/CraftingController-Enhanced",
     "SeesAll/WaterlessSprinklers-Fixed",
-    "Complicatons/rust-legacy-browser-open"
+    "Complicatons/rust-legacy-browser-open",
+    "Swishhyy/Swishhyys-Rust-Plugins"
   ]
 }
