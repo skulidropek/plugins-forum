@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T06:26:06.896Z",
-  "current_author_index": 112,
+  "last_updated": "2026-11-30T07:08:15.460Z",
+  "current_author_index": 120,
   "processed_authors": {
     "djimbou92": {
       "last_processed": "2026-11-22T14:22:20.593Z",
@@ -603,7 +603,7 @@
       "error": "Skipped - too many repositories (7665)"
     },
     "Rahulsinghz": {
-      "last_processed": "2026-11-23T06:55:49.565Z",
+      "last_processed": "2026-11-30T07:08:11.320Z",
       "repositories_found": 2,
       "success": true
     },
@@ -2527,7 +2527,7 @@
       "success": true
     },
     "mtvProof": {
-      "last_processed": "2026-11-23T06:55:53.752Z",
+      "last_processed": "2026-11-30T07:08:15.459Z",
       "repositories_found": 0,
       "success": true
     },
@@ -2542,10 +2542,10 @@
       "success": true
     },
     "TurtleMcTurtle": {
-      "last_processed": "2026-11-23T06:54:28.923Z",
+      "last_processed": "2026-11-30T07:06:50.555Z",
       "repositories_found": 0,
       "success": true,
-      "error": "Skipped - too many repositories (233)"
+      "error": "Skipped - too many repositories (237)"
     },
     "CrabSerg": {
       "last_processed": "2026-11-24T09:13:15.601Z",
@@ -2625,7 +2625,7 @@
       "error": "Skipped - too many repositories (113)"
     },
     "KopatychUSSR": {
-      "last_processed": "2026-11-23T06:55:09.264Z",
+      "last_processed": "2026-11-30T07:07:22.311Z",
       "repositories_found": 2,
       "success": true
     },
@@ -2670,7 +2670,7 @@
       "success": true
     },
     "Mak7Mzh": {
-      "last_processed": "2026-11-23T06:54:35.967Z",
+      "last_processed": "2026-11-30T07:06:42.663Z",
       "repositories_found": 5,
       "success": true
     },
