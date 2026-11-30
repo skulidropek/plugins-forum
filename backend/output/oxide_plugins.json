@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T04:32:29.332Z",
+  "generated_at": "2026-11-30T23:41:05.569Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41280,
+  "count": 41294,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,356 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "PVEDamageGuard",
+      "plugin_author": "gjdunga",
+      "language": "C#",
+      "file": {
+        "path": "oxide/plugins/PVEDamageGuard.cs",
+        "html_url": "https://github.com/gjdunga/PVEDamageGuard/blob/71cc25f6fe3365265a3195b39248e239412621bb/oxide/plugins/PVEDamageGuard.cs",
+        "raw_url": "https://raw.githubusercontent.com/gjdunga/PVEDamageGuard/main/oxide/plugins/PVEDamageGuard.cs",
+        "sha": "08958a9089aff102e1538fc43d118aaf2e3eee87"
+      },
+      "repository": {
+        "full_name": "gjdunga/PVEDamageGuard",
+        "name": "PVEDamageGuard",
+        "html_url": "https://github.com/gjdunga/PVEDamageGuard",
+        "description": "Future-proof Rust NPC classifier, per-attacker damage scaling, and reflect-as-a-service for PVE servers. TruePVE companion.",
+        "owner_login": "gjdunga",
+        "owner_url": "https://github.com/gjdunga",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-05-16T05:40:14Z"
+      },
+      "indexed_at": "2026-11-30T23:40:45.146Z"
+    },
+    {
+      "plugin_name": "SliceLoot",
+      "plugin_author": "PizzaParker07",
+      "language": "C#",
+      "file": {
+        "path": "SliceLoot.cs",
+        "html_url": "https://github.com/PizzaParker07/SliceLoot-HandMade/blob/72a558fab3b1dde06da25510e7aed00ee00095ed/SliceLoot.cs",
+        "raw_url": "https://raw.githubusercontent.com/PizzaParker07/SliceLoot-HandMade/main/SliceLoot.cs",
+        "sha": "137255c4a8c66588963d8496e8ef896b4ddf70bc"
+      },
+      "repository": {
+        "full_name": "PizzaParker07/SliceLoot-HandMade",
+        "name": "SliceLoot-HandMade",
+        "html_url": "https://github.com/PizzaParker07/SliceLoot-HandMade",
+        "description": null,
+        "owner_login": "PizzaParker07",
+        "owner_url": "https://github.com/PizzaParker07",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-11-25T09:53:07Z"
+      },
+      "indexed_at": "2026-11-30T23:40:43.018Z"
+    },
+    {
+      "plugin_name": "RustCheck",
+      "plugin_author": "yukkayho",
+      "language": "C#",
+      "file": {
+        "path": "plugin/RustCheck.cs",
+        "html_url": "https://github.com/yukkayho/RustApp-full/blob/64a60427e4f89357075e7f8b7dbbcf27f55a5fa2/plugin/RustCheck.cs",
+        "raw_url": "https://raw.githubusercontent.com/yukkayho/RustApp-full/main/plugin/RustCheck.cs",
+        "sha": "d4dbf8903a5846c031e2e95b7398791bc2b0bcc2"
+      },
+      "repository": {
+        "full_name": "yukkayho/RustApp-full",
+        "name": "RustApp-full",
+        "html_url": "https://github.com/yukkayho/RustApp-full",
+        "description": null,
+        "owner_login": "yukkayho",
+        "owner_url": "https://github.com/yukkayho",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "created_at": "2026-11-15T09:47:45Z"
+      },
+      "indexed_at": "2026-11-30T23:39:48.788Z"
+    },
+    {
+      "plugin_name": "BackpackButton",
+      "plugin_author": "WheteThunger",
+      "language": "C#",
+      "file": {
+        "path": "BackpackButton.cs",
+        "html_url": "https://github.com/WheteThunger/BackpackButton/blob/69e4723b9615e6e6b6914a211284d4f09d618a06/BackpackButton.cs",
+        "raw_url": "https://raw.githubusercontent.com/WheteThunger/BackpackButton/master/BackpackButton.cs",
+        "sha": "d605665ba97003bc9be449a6dc6cd1f26fa03084"
+      },
+      "repository": {
+        "full_name": "WheteThunger/BackpackButton",
+        "name": "BackpackButton",
+        "html_url": "https://github.com/WheteThunger/BackpackButton",
+        "description": "Plugin for Rust servers that adds a highly configurable button for the Backpacks plugin",
+        "owner_login": "WheteThunger",
+        "owner_url": "https://github.com/WheteThunger",
+        "default_branch": "master",
+        "stargazers_count": 0,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "created_at": "2023-02-03T22:38:49Z"
+      },
+      "indexed_at": "2026-11-30T23:39:47.285Z"
+    },
+    {
+      "plugin_name": "Hub",
+      "plugin_author": "kkostyy",
+      "language": "C#",
+      "file": {
+        "path": "plugins/Hub.cs",
+        "html_url": "https://github.com/kkostyy/ashwine_studio/blob/c0f468c7602e3207d93a76ecb384b2a84b6a5486/plugins/Hub.cs",
+        "raw_url": "https://raw.githubusercontent.com/kkostyy/ashwine_studio/main/plugins/Hub.cs",
+        "sha": "673f12d918b7e18b0eb9208fedf5656e44ffeec0"
+      },
+      "repository": {
+        "full_name": "kkostyy/ashwine_studio",
+        "name": "ashwine_studio",
+        "html_url": "https://github.com/kkostyy/ashwine_studio",
+        "description": null,
+        "owner_login": "kkostyy",
+        "owner_url": "https://github.com/kkostyy",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2026-11-24T20:03:14Z"
+      },
+      "indexed_at": "2026-11-30T23:38:58.050Z"
+    },
+    {
+      "plugin_name": "NewsBroadcaster",
+      "plugin_author": "Mr-Dead2",
+      "language": "C#",
+      "file": {
+        "path": "NewsBroadcaster.cs",
+        "html_url": "https://github.com/Mr-Dead2/newsbroadcaster/blob/d77ed63015afb91d2b74a3965cdc4c442afa4dc8/NewsBroadcaster.cs",
+        "raw_url": "https://raw.githubusercontent.com/Mr-Dead2/newsbroadcaster/main/NewsBroadcaster.cs",
+        "sha": "db53597a3912d328736a4e84034158c5b5e34f30"
+      },
+      "repository": {
+        "full_name": "Mr-Dead2/newsbroadcaster",
+        "name": "newsbroadcaster",
+        "html_url": "https://github.com/Mr-Dead2/newsbroadcaster",
+        "description": null,
+        "owner_login": "Mr-Dead2",
+        "owner_url": "https://github.com/Mr-Dead2",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2025-08-25T14:22:29Z"
+      },
+      "indexed_at": "2026-11-30T23:38:07.931Z"
+    },
+    {
+      "plugin_name": "Arenas",
+      "plugin_author": "kkostyy",
+      "language": "C#",
+      "file": {
+        "path": "plugins/Arenas.cs",
+        "html_url": "https://github.com/kkostyy/ashwine_studio/blob/c0f468c7602e3207d93a76ecb384b2a84b6a5486/plugins/Arenas.cs",
+        "raw_url": "https://raw.githubusercontent.com/kkostyy/ashwine_studio/main/plugins/Arenas.cs",
+        "sha": "b4ead728e5f5fa8311ff2c44c392953ff1e4021e"
+      },
+      "repository": {
+        "full_name": "kkostyy/ashwine_studio",
+        "name": "ashwine_studio",
+        "html_url": "https://github.com/kkostyy/ashwine_studio",
+        "description": null,
+        "owner_login": "kkostyy",
+        "owner_url": "https://github.com/kkostyy",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2026-11-24T20:03:14Z"
+      },
+      "indexed_at": "2026-11-30T23:37:07.614Z"
+    },
+    {
+      "plugin_name": "FerryBoss",
+      "plugin_author": "Igor-lab-colab",
+      "language": "C#",
+      "file": {
+        "path": "FerryBoss.cs",
+        "html_url": "https://github.com/Igor-lab-colab/FerryBoss/blob/bc742ae339227bf36633c709828ed3f992d09a16/FerryBoss.cs",
+        "raw_url": "https://raw.githubusercontent.com/Igor-lab-colab/FerryBoss/main/FerryBoss.cs",
+        "sha": "a23277b4e6fc1b518cddfe747a054629d17a70e3"
+      },
+      "repository": {
+        "full_name": "Igor-lab-colab/FerryBoss",
+        "name": "FerryBoss",
+        "html_url": "https://github.com/Igor-lab-colab/FerryBoss",
+        "description": "FerryBoss: босс на Паромном терминале с гранатомётом в руках. Преследует игроков, бьёт током и обнуляет еду и воду, призывает свиту с ракетными револьверами. На 50% здоровья переходит во вторую стадию: защита от пуль и взрывов растёт, урон и скорость тоже. Маркер на карте, лут в мешках, таймер респавна, вся настройка в конфиге. Автор: Shturman",
+        "owner_login": "Igor-lab-colab",
+        "owner_url": "https://github.com/Igor-lab-colab",
+        "default_branch": "main",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-11-09T15:15:22Z"
+      },
+      "indexed_at": "2026-11-30T23:37:03.415Z"
+    },
+    {
+      "plugin_name": "RustApp",
+      "plugin_author": "yukkayho",
+      "language": "C#",
+      "file": {
+        "path": "plugin/RustApp.cs",
+        "html_url": "https://github.com/yukkayho/RustApp-full/blob/64a60427e4f89357075e7f8b7dbbcf27f55a5fa2/plugin/RustApp.cs",
+        "raw_url": "https://raw.githubusercontent.com/yukkayho/RustApp-full/main/plugin/RustApp.cs",
+        "sha": "1a629eac3e3f409fa7f4cf3d48f781832861b903"
+      },
+      "repository": {
+        "full_name": "yukkayho/RustApp-full",
+        "name": "RustApp-full",
+        "html_url": "https://github.com/yukkayho/RustApp-full",
+        "description": null,
+        "owner_login": "yukkayho",
+        "owner_url": "https://github.com/yukkayho",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "created_at": "2026-11-15T09:47:45Z"
+      },
+      "indexed_at": "2026-11-30T23:36:59.461Z"
+    },
+    {
+      "plugin_name": "RustApp",
+      "plugin_author": "yukkayho",
+      "language": "C#",
+      "file": {
+        "path": "local/RustApp.cs",
+        "html_url": "https://github.com/yukkayho/RustApp-full/blob/64a60427e4f89357075e7f8b7dbbcf27f55a5fa2/local/RustApp.cs",
+        "raw_url": "https://raw.githubusercontent.com/yukkayho/RustApp-full/main/local/RustApp.cs",
+        "sha": "1a629eac3e3f409fa7f4cf3d48f781832861b903"
+      },
+      "repository": {
+        "full_name": "yukkayho/RustApp-full",
+        "name": "RustApp-full",
+        "html_url": "https://github.com/yukkayho/RustApp-full",
+        "description": null,
+        "owner_login": "yukkayho",
+        "owner_url": "https://github.com/yukkayho",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "created_at": "2026-11-15T09:47:45Z"
+      },
+      "indexed_at": "2026-11-30T23:35:49.430Z"
+    },
+    {
+      "plugin_name": "PlayerBasePvpZones",
+      "plugin_author": "HunterZ",
+      "language": "C#",
+      "file": {
+        "path": "PlayerBasePvpZones.cs",
+        "html_url": "https://github.com/HunterZ/rustmods/blob/ad2b0239eb2392eaaa9a1b8abe3cc23eec966690/PlayerBasePvpZones.cs",
+        "raw_url": "https://raw.githubusercontent.com/HunterZ/rustmods/main/PlayerBasePvpZones.cs",
+        "sha": "99d798c5adb864edc1f254768302ab19b68ba66a"
+      },
+      "repository": {
+        "full_name": "HunterZ/rustmods",
+        "name": "rustmods",
+        "html_url": "https://github.com/HunterZ/rustmods",
+        "description": "Mods for the PC game Rust",
+        "owner_login": "HunterZ",
+        "owner_url": "https://github.com/HunterZ",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 13,
+        "created_at": "2023-12-07T02:52:55Z"
+      },
+      "indexed_at": "2026-11-30T23:35:48.576Z"
+    },
+    {
+      "plugin_name": "RoadBradley",
+      "plugin_author": "Swishhyy",
+      "language": "C#",
+      "file": {
+        "path": "RoadBradley/RoadBradley.cs",
+        "html_url": "https://github.com/Swishhyy/Swishhyys-Rust-Plugins/blob/9af901deca2153be8cf199797cceec9821201a35/RoadBradley/RoadBradley.cs",
+        "raw_url": "https://raw.githubusercontent.com/Swishhyy/Swishhyys-Rust-Plugins/main/RoadBradley/RoadBradley.cs",
+        "sha": "32f023b12680ed414ab3fdff5ca95e244cfcd671"
+      },
+      "repository": {
+        "full_name": "Swishhyy/Swishhyys-Rust-Plugins",
+        "name": "Swishhyys-Rust-Plugins",
+        "html_url": "https://github.com/Swishhyy/Swishhyys-Rust-Plugins",
+        "description": null,
+        "owner_login": "Swishhyy",
+        "owner_url": "https://github.com/Swishhyy",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-11-26T15:51:56Z"
+      },
+      "indexed_at": "2026-11-30T23:34:00.774Z"
+    },
+    {
+      "plugin_name": "Stats",
+      "plugin_author": "imurheimofficial",
+      "language": "C#",
+      "file": {
+        "path": "src/Stats.cs",
+        "html_url": "https://github.com/imurheimofficial/rust-animal-plugin/blob/b62385bb575725e585607f1d5c42da934c433e21/src/Stats.cs",
+        "raw_url": "https://raw.githubusercontent.com/imurheimofficial/rust-animal-plugin/main/src/Stats.cs",
+        "sha": "52c05a3e5e197a84c24f90b4507dc35bae308e08"
+      },
+      "repository": {
+        "full_name": "imurheimofficial/rust-animal-plugin",
+        "name": "rust-animal-plugin",
+        "html_url": "https://github.com/imurheimofficial/rust-animal-plugin",
+        "description": null,
+        "owner_login": "imurheimofficial",
+        "owner_url": "https://github.com/imurheimofficial",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-10-10T21:22:13Z"
+      },
+      "indexed_at": "2026-11-30T23:33:52.835Z"
+    },
+    {
+      "plugin_name": "OxideCompat",
+      "plugin_author": "Grimm530",
+      "language": "C#",
+      "file": {
+        "path": "BradleyDrops/OxideCompat.cs",
+        "html_url": "https://github.com/Grimm530/HarmonyMods/blob/e477f1862e33ffaa2c110b39d04d7bb83147ea3c/BradleyDrops/OxideCompat.cs",
+        "raw_url": "https://raw.githubusercontent.com/Grimm530/HarmonyMods/main/BradleyDrops/OxideCompat.cs",
+        "sha": "43ca3805221f662ec948eee08b74fe3326c5ea7e"
+      },
+      "repository": {
+        "full_name": "Grimm530/HarmonyMods",
+        "name": "HarmonyMods",
+        "html_url": "https://github.com/Grimm530/HarmonyMods",
+        "description": "Grimmzone Rust server Harmony mods",
+        "owner_login": "Grimm530",
+        "owner_url": "https://github.com/Grimm530",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-07-12T18:25:28Z"
+      },
+      "indexed_at": "2026-11-30T23:33:52.321Z"
     },
     {
       "plugin_name": "ScientistPatrols",
