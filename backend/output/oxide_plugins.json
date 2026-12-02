@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T23:41:05.569Z",
+  "generated_at": "2026-12-02T11:07:18.681Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41294,
+  "count": 41299,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,131 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "GuerraFriaSeasonV117",
+      "plugin_author": "kaiquedupix-max",
+      "language": "C#",
+      "file": {
+        "path": "rust-plugins/GuerraFriaSeasonV117.cs",
+        "html_url": "https://github.com/kaiquedupix-max/Guerrafira-railway/blob/7744ef929185c93f30140241b45f55f9e42c5fd3/rust-plugins/GuerraFriaSeasonV117.cs",
+        "raw_url": "https://raw.githubusercontent.com/kaiquedupix-max/Guerrafira-railway/main/rust-plugins/GuerraFriaSeasonV117.cs",
+        "sha": "168dee09b6aec39dc0f072896553cc67d7a7c7d0"
+      },
+      "repository": {
+        "full_name": "kaiquedupix-max/Guerrafira-railway",
+        "name": "Guerrafira-railway",
+        "html_url": "https://github.com/kaiquedupix-max/Guerrafira-railway",
+        "description": null,
+        "owner_login": "kaiquedupix-max",
+        "owner_url": "https://github.com/kaiquedupix-max",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 3,
+        "created_at": "2026-08-11T23:36:30Z"
+      },
+      "indexed_at": "2026-12-02T11:06:56.887Z"
+    },
+    {
+      "plugin_name": "RustCheck",
+      "plugin_author": "yukkayho",
+      "language": "C#",
+      "file": {
+        "path": "data/plugins/plugin-1792650058840.cs",
+        "html_url": "https://github.com/yukkayho/RustApp-full/blob/64a60427e4f89357075e7f8b7dbbcf27f55a5fa2/data/plugins/plugin-1792650058840.cs",
+        "raw_url": "https://raw.githubusercontent.com/yukkayho/RustApp-full/main/data/plugins/plugin-1792650058840.cs",
+        "sha": "ec5a4c318c535b298b8b1b71ad44ef2c77833aa1"
+      },
+      "repository": {
+        "full_name": "yukkayho/RustApp-full",
+        "name": "RustApp-full",
+        "html_url": "https://github.com/yukkayho/RustApp-full",
+        "description": null,
+        "owner_login": "yukkayho",
+        "owner_url": "https://github.com/yukkayho",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "created_at": "2026-11-15T09:47:45Z"
+      },
+      "indexed_at": "2026-12-02T11:06:47.686Z"
+    },
+    {
+      "plugin_name": "Social",
+      "plugin_author": "kkostyy",
+      "language": "C#",
+      "file": {
+        "path": "plugins/Social.cs",
+        "html_url": "https://github.com/kkostyy/ashwine_studio/blob/c0f468c7602e3207d93a76ecb384b2a84b6a5486/plugins/Social.cs",
+        "raw_url": "https://raw.githubusercontent.com/kkostyy/ashwine_studio/main/plugins/Social.cs",
+        "sha": "8b69664718d1a43555599ba1023703558d56b2c0"
+      },
+      "repository": {
+        "full_name": "kkostyy/ashwine_studio",
+        "name": "ashwine_studio",
+        "html_url": "https://github.com/kkostyy/ashwine_studio",
+        "description": null,
+        "owner_login": "kkostyy",
+        "owner_url": "https://github.com/kkostyy",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2026-11-24T20:03:14Z"
+      },
+      "indexed_at": "2026-12-02T11:06:43.879Z"
+    },
+    {
+      "plugin_name": "RZombiesReworked",
+      "plugin_author": "Swishhyy",
+      "language": "C#",
+      "file": {
+        "path": "RZombiesReworked.cs",
+        "html_url": "https://github.com/Swishhyy/RZombies-Reworked/blob/96a4427f3c8caf659d7c1a5d84344f16f6207ea9/RZombiesReworked.cs",
+        "raw_url": "https://raw.githubusercontent.com/Swishhyy/RZombies-Reworked/master/RZombiesReworked.cs",
+        "sha": "cc756752184c20964823837a5733aedceb3a5473"
+      },
+      "repository": {
+        "full_name": "Swishhyy/RZombies-Reworked",
+        "name": "RZombies-Reworked",
+        "html_url": "https://github.com/Swishhyy/RZombies-Reworked",
+        "description": null,
+        "owner_login": "Swishhyy",
+        "owner_url": "https://github.com/Swishhyy",
+        "default_branch": "master",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2025-04-05T20:12:16Z"
+      },
+      "indexed_at": "2026-12-02T11:06:38.958Z"
+    },
+    {
+      "plugin_name": "SuperPVxInfo",
+      "plugin_author": "HunterZ",
+      "language": "C#",
+      "file": {
+        "path": "SuperPVxInfo.cs",
+        "html_url": "https://github.com/HunterZ/rustmods/blob/ad2b0239eb2392eaaa9a1b8abe3cc23eec966690/SuperPVxInfo.cs",
+        "raw_url": "https://raw.githubusercontent.com/HunterZ/rustmods/main/SuperPVxInfo.cs",
+        "sha": "d2d8e77828b1afdfbf33c59ab405abfc3097f773"
+      },
+      "repository": {
+        "full_name": "HunterZ/rustmods",
+        "name": "rustmods",
+        "html_url": "https://github.com/HunterZ/rustmods",
+        "description": "Mods for the PC game Rust",
+        "owner_login": "HunterZ",
+        "owner_url": "https://github.com/HunterZ",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 13,
+        "created_at": "2023-12-07T02:52:55Z"
+      },
+      "indexed_at": "2026-12-02T11:06:30.730Z"
     },
     {
       "plugin_name": "PVEDamageGuard",
