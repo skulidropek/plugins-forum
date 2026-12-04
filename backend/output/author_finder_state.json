@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03T06:59:56.488Z",
-  "current_author_index": 255,
+  "last_updated": "2026-12-04T08:00:28.912Z",
+  "current_author_index": 296,
   "processed_authors": {
     "djimbou92": {
       "last_processed": "2026-11-22T14:22:20.593Z",
@@ -580,7 +580,7 @@
       "success": true
     },
     "Hardcore-fs": {
-      "last_processed": "2026-11-25T08:00:08.428Z",
+      "last_processed": "2026-12-04T07:53:39.741Z",
       "repositories_found": 0,
       "success": true
     },
@@ -597,10 +597,10 @@
       "error": "Skipped - too many repositories (107)"
     },
     "CyberSys": {
-      "last_processed": "2026-11-25T07:54:44.247Z",
+      "last_processed": "2026-12-04T07:50:25.693Z",
       "repositories_found": 0,
       "success": true,
-      "error": "Skipped - too many repositories (7665)"
+      "error": "Skipped - too many repositories (7748)"
     },
     "Rahulsinghz": {
       "last_processed": "2026-11-30T07:08:11.320Z",
@@ -634,15 +634,15 @@
       "success": true
     },
     "Jake-Rich": {
-      "last_processed": "2026-11-25T07:46:37.544Z",
+      "last_processed": "2026-12-04T07:43:53.365Z",
       "repositories_found": 3,
       "success": true
     },
     "bmgjet": {
-      "last_processed": "2026-11-25T07:59:10.573Z",
+      "last_processed": "2026-12-04T07:53:00.075Z",
       "repositories_found": 0,
       "success": true,
-      "error": "Skipped - too many repositories (127)"
+      "error": "Skipped - too many repositories (130)"
     },
     "yetzt": {
       "last_processed": "2026-11-26T07:47:51.266Z",
@@ -688,7 +688,7 @@
       "error": "Skipped - too many repositories (119)"
     },
     "Tryhard999": {
-      "last_processed": "2026-11-24T22:28:01.514Z",
+      "last_processed": "2026-12-04T07:41:45.037Z",
       "repositories_found": 4,
       "success": true
     },
@@ -703,7 +703,7 @@
       "success": true
     },
     "Slut": {
-      "last_processed": "2026-11-25T07:48:09.185Z",
+      "last_processed": "2026-12-04T07:45:02.721Z",
       "repositories_found": 3,
       "success": true
     },
@@ -713,7 +713,7 @@
       "success": true
     },
     "Ragonz2": {
-      "last_processed": "2026-11-25T07:45:49.037Z",
+      "last_processed": "2026-12-04T07:43:23.330Z",
       "repositories_found": 1,
       "success": true
     },
@@ -826,7 +826,7 @@
       "success": true
     },
     "shady14u": {
-      "last_processed": "2026-11-25T21:26:20.150Z",
+      "last_processed": "2026-12-04T07:59:47.611Z",
       "repositories_found": 8,
       "success": true
     },
@@ -866,13 +866,13 @@
       "success": true
     },
     "achrafthedev": {
-      "last_processed": "2026-11-25T07:59:14.498Z",
+      "last_processed": "2026-12-04T07:53:03.900Z",
       "repositories_found": 0,
       "success": true,
       "error": "Skipped - too many repositories (115)"
     },
     "EReis0": {
-      "last_processed": "2026-11-25T08:00:05.885Z",
+      "last_processed": "2026-12-04T07:53:37.513Z",
       "repositories_found": 1,
       "success": true
     },
@@ -893,7 +893,7 @@
       "success": true
     },
     "Visagalis": {
-      "last_processed": "2026-11-25T08:02:07.610Z",
+      "last_processed": "2026-12-04T07:55:07.878Z",
       "repositories_found": 2,
       "success": true
     },
@@ -1068,7 +1068,7 @@
       "success": true
     },
     "setfps": {
-      "last_processed": "2026-11-25T07:58:21.024Z",
+      "last_processed": "2026-12-04T07:52:20.379Z",
       "repositories_found": 1,
       "success": true
     },
@@ -1078,7 +1078,7 @@
       "success": true
     },
     "sami3737": {
-      "last_processed": "2026-11-24T22:28:55.076Z",
+      "last_processed": "2026-12-04T07:42:56.969Z",
       "repositories_found": 23,
       "success": true
     },
@@ -1129,7 +1129,7 @@
       "success": true
     },
     "Substrata1": {
-      "last_processed": "2026-11-25T07:59:00.781Z",
+      "last_processed": "2026-12-04T07:52:51.222Z",
       "repositories_found": 5,
       "success": true
     },
@@ -1195,7 +1195,7 @@
       "success": true
     },
     "SkiTee3000": {
-      "last_processed": "2026-11-25T07:59:51.043Z",
+      "last_processed": "2026-12-04T07:53:28.307Z",
       "repositories_found": 2,
       "success": true
     },
@@ -1282,7 +1282,7 @@
       "success": true
     },
     "txnitxnichopper": {
-      "last_processed": "2026-11-25T07:47:59.683Z",
+      "last_processed": "2026-12-04T07:44:56.557Z",
       "repositories_found": 1,
       "success": true
     },
@@ -1720,7 +1720,7 @@
       "success": true
     },
     "Pho3niX90": {
-      "last_processed": "2026-11-25T21:25:22.783Z",
+      "last_processed": "2026-12-04T07:58:50.839Z",
       "repositories_found": 5,
       "success": true
     },
@@ -1821,7 +1821,7 @@
       "success": true
     },
     "dan4451": {
-      "last_processed": "2026-11-25T07:57:03.330Z",
+      "last_processed": "2026-12-04T07:51:51.037Z",
       "repositories_found": 1,
       "success": true
     },
@@ -2114,7 +2114,7 @@
       "success": true
     },
     "db13256-hash": {
-      "last_processed": "2026-11-25T07:55:19.805Z",
+      "last_processed": "2026-12-04T07:50:46.696Z",
       "repositories_found": 2,
       "success": true
     },
@@ -2149,7 +2149,7 @@
       "success": true
     },
     "MateoTaylor": {
-      "last_processed": "2026-11-25T07:55:12.859Z",
+      "last_processed": "2026-12-04T07:50:41.807Z",
       "repositories_found": 1,
       "success": true
     },
@@ -2169,22 +2169,22 @@
       "success": true
     },
     "SeesAll": {
-      "last_processed": "2026-11-25T07:56:37.745Z",
+      "last_processed": "2026-12-04T07:51:34.469Z",
       "repositories_found": 22,
       "success": true
     },
     "Fritoqc": {
-      "last_processed": "2026-11-25T21:27:01.191Z",
+      "last_processed": "2026-12-04T08:00:28.912Z",
       "repositories_found": 1,
       "success": true
     },
     "lagzya-dev": {
-      "last_processed": "2026-11-24T22:27:47.645Z",
+      "last_processed": "2026-12-04T07:41:29.270Z",
       "repositories_found": 4,
       "success": true
     },
     "UnrealSalty": {
-      "last_processed": "2026-11-25T21:26:53.936Z",
+      "last_processed": "2026-12-04T08:00:21.219Z",
       "repositories_found": 1,
       "success": true
     },
@@ -2205,17 +2205,17 @@
       "success": true
     },
     "features-not-bugs": {
-      "last_processed": "2026-11-25T21:26:43.892Z",
+      "last_processed": "2026-12-04T08:00:11.021Z",
       "repositories_found": 1,
       "success": true
     },
     "VoodooCor": {
-      "last_processed": "2026-11-25T07:58:47.773Z",
+      "last_processed": "2026-12-04T07:52:42.583Z",
       "repositories_found": 1,
       "success": true
     },
     "Juan321654": {
-      "last_processed": "2026-11-25T21:25:30.125Z",
+      "last_processed": "2026-12-04T07:58:57.937Z",
       "repositories_found": 0,
       "success": true,
       "error": "Skipped - too many repositories (161)"
@@ -2226,17 +2226,17 @@
       "success": true
     },
     "Teoory": {
-      "last_processed": "2026-11-25T08:04:43.588Z",
+      "last_processed": "2026-12-04T07:56:37.893Z",
       "repositories_found": 1,
       "success": true
     },
     "PlaySafeID": {
-      "last_processed": "2026-11-25T08:01:24.955Z",
+      "last_processed": "2026-12-04T07:54:39.449Z",
       "repositories_found": 0,
       "success": true
     },
     "GabrielTrigo": {
-      "last_processed": "2026-11-25T08:01:20.300Z",
+      "last_processed": "2026-12-04T07:54:36.007Z",
       "repositories_found": 5,
       "success": true
     },
@@ -2251,12 +2251,12 @@
       "success": true
     },
     "S1gil0": {
-      "last_processed": "2026-11-25T07:57:16.200Z",
+      "last_processed": "2026-12-04T07:51:58.225Z",
       "repositories_found": 0,
       "success": true
     },
     "thetimmyman": {
-      "last_processed": "2026-11-25T07:58:10.002Z",
+      "last_processed": "2026-12-04T07:52:13.304Z",
       "repositories_found": 0,
       "success": true
     },
@@ -2276,12 +2276,12 @@
       "success": true
     },
     "LoneWolfRust": {
-      "last_processed": "2026-11-25T07:58:27.939Z",
+      "last_processed": "2026-12-04T07:52:25.403Z",
       "repositories_found": 2,
       "success": true
     },
     "NoxiousPluK": {
-      "last_processed": "2026-11-25T07:49:41.351Z",
+      "last_processed": "2026-12-04T07:45:58.226Z",
       "repositories_found": 2,
       "success": true
     },
@@ -2296,7 +2296,7 @@
       "success": true
     },
     "jcdrqtx": {
-      "last_processed": "2026-11-25T07:58:41.016Z",
+      "last_processed": "2026-12-04T07:52:36.835Z",
       "repositories_found": 3,
       "success": true
     },
@@ -2306,7 +2306,7 @@
       "success": true
     },
     "Eremith-s": {
-      "last_processed": "2026-11-25T07:59:04.742Z",
+      "last_processed": "2026-12-04T07:52:54.445Z",
       "repositories_found": 1,
       "success": true
     },
@@ -2316,7 +2316,7 @@
       "success": true
     },
     "PationPrime": {
-      "last_processed": "2026-11-25T07:56:57.783Z",
+      "last_processed": "2026-12-04T07:51:46.960Z",
       "repositories_found": 1,
       "success": true
     },
@@ -2326,7 +2326,7 @@
       "success": true
     },
     "AntoineRatoUniversity": {
-      "last_processed": "2026-11-25T07:56:01.029Z",
+      "last_processed": "2026-12-04T07:51:10.917Z",
       "repositories_found": 1,
       "success": true
     },
@@ -2352,7 +2352,7 @@
       "success": true
     },
     "L4m1fy": {
-      "last_processed": "2026-11-25T07:49:48.114Z",
+      "last_processed": "2026-12-04T07:46:05.203Z",
       "repositories_found": 3,
       "success": true
     },
@@ -2362,12 +2362,12 @@
       "success": true
     },
     "Nodemcu1": {
-      "last_processed": "2026-11-24T22:29:02.312Z",
+      "last_processed": "2026-12-04T07:43:05.221Z",
       "repositories_found": 1,
       "success": true
     },
     "oscarcodedev": {
-      "last_processed": "2026-11-24T22:28:03.700Z",
+      "last_processed": "2026-12-04T07:41:47.233Z",
       "repositories_found": 0,
       "success": true
     },
