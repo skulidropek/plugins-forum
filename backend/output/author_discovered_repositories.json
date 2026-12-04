@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T08:00:28.912Z",
+  "generated_at": "2026-12-04T20:53:13.240Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1526,
+  "count": 1528,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -591,6 +591,7 @@
     "TheNeo2k/Kits",
     "ThePitereq/Carbon.Common",
     "ThePitereq/Oxide.Rust",
+    "ThePitereq/rust-admin-panel",
     "ToastyToast25/Skinbox",
     "Tomaxikz/Game-Plugins",
     "Tomaxikz/Plugin-for-player-manager",
@@ -1019,6 +1020,7 @@
     "cipeaX/travelling-vendor-data",
     "codeStev/Rust-Plugin-Basics",
     "codefling-0xf/cui-library",
+    "collectVood/Oxide.CSharp",
     "collectVood/Oxide.Core",
     "collectVood/Oxide.Rust",
     "collectVood/Stations",
