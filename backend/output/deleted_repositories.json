@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T02:52:16.914Z",
-  "count": 150,
+  "generated_at": "2026-12-05T10:17:17.056Z",
+  "count": 153,
   "repositories": [
     "13dasd123/Rust-School-Plugins",
     "13dasd123/RustPluginsDumpWithAI",
@@ -24,6 +24,7 @@
     "FtuoilXelrash/OxidePack",
     "FtuoilXelrash/RaidableShelters",
     "FtuoilXelrash/rBumShacks",
+    "Grimm530/HarmonyMods",
     "Hamunaptra77/Rust-ServerManager",
     "Hamunaptra77/uMods",
     "Hardcore-fs/PlayerAdministration",
@@ -44,6 +45,7 @@
     "PlaySafeID/playsafe-id-community-plugins",
     "PsixXxrus/MyTask",
     "REALJasonAU/maze-test",
+    "Remod-org/ChatBot",
     "RustyyTown/plugins",
     "S1gil0/RustAI",
     "SeesAll/SmartRecon",
@@ -59,6 +61,7 @@
     "Wrecks830/RaidableShelters",
     "Wrecks830/WhatIsIt",
     "Wrecks830/rustplugin-scraponomics",
+    "Y4n1ss3/Rust",
     "Zackslay/RustStats",
     "abolfazl3133/leaked_new_rust_plugins_AI_Dumped",
     "aethyriion/gaming-platform",
