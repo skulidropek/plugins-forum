@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T11:07:18.681Z",
+  "generated_at": "2026-12-07T12:31:54.136Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41299,
+  "count": 41301,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,56 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "GhostCorpseFix",
+      "plugin_author": "Mak7Mzh",
+      "language": "C#",
+      "file": {
+        "path": "GhostCorpseFix.cs",
+        "html_url": "https://github.com/Mak7Mzh/Ghost-Corpse-Fix/blob/f266baabfc233499d939e6332f24a0fe123e3860/GhostCorpseFix.cs",
+        "raw_url": "https://raw.githubusercontent.com/Mak7Mzh/Ghost-Corpse-Fix/main/GhostCorpseFix.cs",
+        "sha": "64a5658ac9a611d739917f75445b52448a3da8c1"
+      },
+      "repository": {
+        "full_name": "Mak7Mzh/Ghost-Corpse-Fix",
+        "name": "Ghost-Corpse-Fix",
+        "html_url": "https://github.com/Mak7Mzh/Ghost-Corpse-Fix",
+        "description": "Rust Plugin | Remove Ghost Corpses",
+        "owner_login": "Mak7Mzh",
+        "owner_url": "https://github.com/Mak7Mzh",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2025-12-04T15:49:42Z"
+      },
+      "indexed_at": "2026-12-07T12:31:21.856Z"
+    },
+    {
+      "plugin_name": "CSharpExtension",
+      "plugin_author": "OxideMod",
+      "language": "C#",
+      "file": {
+        "path": "src/CSharpExtension.cs",
+        "html_url": "https://github.com/OxideMod/Oxide.CSharp/blob/4d4f27f984c0ceb335abd281bcce1b1a6c859b7d/src/CSharpExtension.cs",
+        "raw_url": "https://raw.githubusercontent.com/OxideMod/Oxide.CSharp/develop/src/CSharpExtension.cs",
+        "sha": "73c04607514343417d279ca982f63419b1a475b4"
+      },
+      "repository": {
+        "full_name": "OxideMod/Oxide.CSharp",
+        "name": "Oxide.CSharp",
+        "html_url": "https://github.com/OxideMod/Oxide.CSharp",
+        "description": "C#/CSharp (.cs) plugin support for the Oxide modding framework",
+        "owner_login": "OxideMod",
+        "owner_url": "https://github.com/OxideMod",
+        "default_branch": "develop",
+        "stargazers_count": 6,
+        "forks_count": 16,
+        "open_issues_count": 0,
+        "created_at": "2020-01-23T02:45:29Z"
+      },
+      "indexed_at": "2026-12-07T12:30:36.531Z"
     },
     {
       "plugin_name": "GuerraFriaSeasonV117",
