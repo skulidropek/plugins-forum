@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T00:20:43.725Z",
+  "generated_at": "2026-12-09T11:57:06.576Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41306,
+  "count": 41311,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,131 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "Shop",
+      "plugin_author": "kkostyy",
+      "language": "C#",
+      "file": {
+        "path": "plugins/Shop.cs",
+        "html_url": "https://github.com/kkostyy/ashwine_studio/blob/c0f468c7602e3207d93a76ecb384b2a84b6a5486/plugins/Shop.cs",
+        "raw_url": "https://raw.githubusercontent.com/kkostyy/ashwine_studio/main/plugins/Shop.cs",
+        "sha": "adad3607edaa6148429452569175d1989bfb6f67"
+      },
+      "repository": {
+        "full_name": "kkostyy/ashwine_studio",
+        "name": "ashwine_studio",
+        "html_url": "https://github.com/kkostyy/ashwine_studio",
+        "description": null,
+        "owner_login": "kkostyy",
+        "owner_url": "https://github.com/kkostyy",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2026-11-24T20:03:14Z"
+      },
+      "indexed_at": "2026-12-09T11:56:42.878Z"
+    },
+    {
+      "plugin_name": "SurvivalShop",
+      "plugin_author": "admin4eg",
+      "language": "C#",
+      "file": {
+        "path": "SurvivalShop.cs",
+        "html_url": "https://github.com/admin4eg/survivalshop-rust/blob/b6d57e762a398d45ee4e54939e98fd14c3b7ea96/SurvivalShop.cs",
+        "raw_url": "https://raw.githubusercontent.com/admin4eg/survivalshop-rust/main/SurvivalShop.cs",
+        "sha": "4ba802d61f42c6e16c733033dabf5e6a682e25d3"
+      },
+      "repository": {
+        "full_name": "admin4eg/survivalshop-rust",
+        "name": "survivalshop-rust",
+        "html_url": "https://github.com/admin4eg/survivalshop-rust",
+        "description": null,
+        "owner_login": "admin4eg",
+        "owner_url": "https://github.com/admin4eg",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2022-05-06T09:43:49Z"
+      },
+      "indexed_at": "2026-12-09T11:56:24.906Z"
+    },
+    {
+      "plugin_name": "VehicleDeployedLocks",
+      "plugin_author": "WheteThunger",
+      "language": "C#",
+      "file": {
+        "path": "VehicleDeployedLocks.cs",
+        "html_url": "https://github.com/WheteThunger/VehicleDeployedLocks/blob/42a11b8a26ff0e7046d42e26a48785438b33262e/VehicleDeployedLocks.cs",
+        "raw_url": "https://raw.githubusercontent.com/WheteThunger/VehicleDeployedLocks/master/VehicleDeployedLocks.cs",
+        "sha": "f469cafa957cdbf317d49c2c41c668a7a705dea8"
+      },
+      "repository": {
+        "full_name": "WheteThunger/VehicleDeployedLocks",
+        "name": "VehicleDeployedLocks",
+        "html_url": "https://github.com/WheteThunger/VehicleDeployedLocks",
+        "description": "Allows players to deploy code locks and key locks onto vehicles",
+        "owner_login": "WheteThunger",
+        "owner_url": "https://github.com/WheteThunger",
+        "default_branch": "master",
+        "stargazers_count": 1,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "created_at": "2020-09-02T03:30:54Z"
+      },
+      "indexed_at": "2026-12-09T11:55:19.446Z"
+    },
+    {
+      "plugin_name": "ItemRetriever",
+      "plugin_author": "WheteThunger",
+      "language": "C#",
+      "file": {
+        "path": "ItemRetriever.cs",
+        "html_url": "https://github.com/WheteThunger/ItemRetriever/blob/30bfcfbca668cbcba22c6d244946fc3be25bfb73/ItemRetriever.cs",
+        "raw_url": "https://raw.githubusercontent.com/WheteThunger/ItemRetriever/master/ItemRetriever.cs",
+        "sha": "af7e6ea903bc7f71da0d9c212ba53ae2b4784f94"
+      },
+      "repository": {
+        "full_name": "WheteThunger/ItemRetriever",
+        "name": "ItemRetriever",
+        "html_url": "https://github.com/WheteThunger/ItemRetriever",
+        "description": "Plugins for Rust servers that allows players to build, craft, reload and more using items from external containers",
+        "owner_login": "WheteThunger",
+        "owner_url": "https://github.com/WheteThunger",
+        "default_branch": "master",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2022-07-08T10:41:24Z"
+      },
+      "indexed_at": "2026-12-09T11:55:18.841Z"
+    },
+    {
+      "plugin_name": "ValkyrBridge",
+      "plugin_author": "kwy404",
+      "language": "C#",
+      "file": {
+        "path": "integrations/rust-oxide/ValkyrBridge.cs",
+        "html_url": "https://github.com/kwy404/valkyr/blob/bf4b6a5946a6d9bffc63b19faf8900489ac3a0be/integrations/rust-oxide/ValkyrBridge.cs",
+        "raw_url": "https://raw.githubusercontent.com/kwy404/valkyr/main/integrations/rust-oxide/ValkyrBridge.cs",
+        "sha": "b7a4caef5c6e7eb5ddedaefa803455553f5f70fd"
+      },
+      "repository": {
+        "full_name": "kwy404/valkyr",
+        "name": "valkyr",
+        "html_url": "https://github.com/kwy404/valkyr",
+        "description": "Open source anti-cheat for multiplayer games, written in Rust: server side detection, an aim model, real time client scanning, an optional kernel tier, bans API and an admin panel.",
+        "owner_login": "kwy404",
+        "owner_url": "https://github.com/kwy404",
+        "default_branch": "main",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-12-04T16:10:23Z"
+      },
+      "indexed_at": "2026-12-09T11:53:30.672Z"
     },
     {
       "plugin_name": "SeedlessFood",
