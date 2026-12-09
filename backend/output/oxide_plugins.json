@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T13:36:23.650Z",
+  "generated_at": "2026-12-09T00:20:43.725Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41302,
+  "count": 41306,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,106 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "SeedlessFood",
+      "plugin_author": "VisEntities",
+      "language": "C#",
+      "file": {
+        "path": "SeedlessFood.cs",
+        "html_url": "https://github.com/VisEntities/SeedlessFood/blob/2b9d12cf9797bd2fc204278eda63ac2194013824/SeedlessFood.cs",
+        "raw_url": "https://raw.githubusercontent.com/VisEntities/SeedlessFood/master/SeedlessFood.cs",
+        "sha": "108260148a6d8e200b13a7ccc4e8093ceed5c348"
+      },
+      "repository": {
+        "full_name": "VisEntities/SeedlessFood",
+        "name": "SeedlessFood",
+        "html_url": "https://github.com/VisEntities/SeedlessFood",
+        "description": "Removes seeds from players' inventories when they eat fruits or vegetables",
+        "owner_login": "VisEntities",
+        "owner_url": "https://github.com/VisEntities",
+        "default_branch": "master",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2024-03-19T08:59:00Z"
+      },
+      "indexed_at": "2026-12-09T00:20:42.047Z"
+    },
+    {
+      "plugin_name": "CSharpPluginLoader",
+      "plugin_author": "OxideMod",
+      "language": "C#",
+      "file": {
+        "path": "src/CSharpPluginLoader.cs",
+        "html_url": "https://github.com/OxideMod/Oxide.CSharp/blob/4d4f27f984c0ceb335abd281bcce1b1a6c859b7d/src/CSharpPluginLoader.cs",
+        "raw_url": "https://raw.githubusercontent.com/OxideMod/Oxide.CSharp/develop/src/CSharpPluginLoader.cs",
+        "sha": "c92c3443e8828ac5f675c59773bcff6de5186522"
+      },
+      "repository": {
+        "full_name": "OxideMod/Oxide.CSharp",
+        "name": "Oxide.CSharp",
+        "html_url": "https://github.com/OxideMod/Oxide.CSharp",
+        "description": "C#/CSharp (.cs) plugin support for the Oxide modding framework",
+        "owner_login": "OxideMod",
+        "owner_url": "https://github.com/OxideMod",
+        "default_branch": "develop",
+        "stargazers_count": 6,
+        "forks_count": 16,
+        "open_issues_count": 0,
+        "created_at": "2020-01-23T02:45:29Z"
+      },
+      "indexed_at": "2026-12-09T00:20:18.146Z"
+    },
+    {
+      "plugin_name": "PrismCart",
+      "plugin_author": "savrius-sh",
+      "language": "C#",
+      "file": {
+        "path": "PrismCart.cs",
+        "html_url": "https://github.com/savrius-sh/PrismCart_plugin/blob/21cc0578044318622a1968eb1c8171b106745746/PrismCart.cs",
+        "raw_url": "https://raw.githubusercontent.com/savrius-sh/PrismCart_plugin/main/PrismCart.cs",
+        "sha": "11a15f46ac1d75165bdfafff4740f2c078590ccb"
+      },
+      "repository": {
+        "full_name": "savrius-sh/PrismCart_plugin",
+        "name": "PrismCart_plugin",
+        "html_url": "https://github.com/savrius-sh/PrismCart_plugin",
+        "description": "Oxide plugin for Rust game server and PrismStore",
+        "owner_login": "savrius-sh",
+        "owner_url": "https://github.com/savrius-sh",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2023-05-02T18:24:52Z"
+      },
+      "indexed_at": "2026-12-09T00:19:13.075Z"
+    },
+    {
+      "plugin_name": "CompilablePlugin",
+      "plugin_author": "OxideMod",
+      "language": "C#",
+      "file": {
+        "path": "src/CompilablePlugin.cs",
+        "html_url": "https://github.com/OxideMod/Oxide.CSharp/blob/4d4f27f984c0ceb335abd281bcce1b1a6c859b7d/src/CompilablePlugin.cs",
+        "raw_url": "https://raw.githubusercontent.com/OxideMod/Oxide.CSharp/develop/src/CompilablePlugin.cs",
+        "sha": "187344a1ba14b889dad685bdc20bcce4fa371a3e"
+      },
+      "repository": {
+        "full_name": "OxideMod/Oxide.CSharp",
+        "name": "Oxide.CSharp",
+        "html_url": "https://github.com/OxideMod/Oxide.CSharp",
+        "description": "C#/CSharp (.cs) plugin support for the Oxide modding framework",
+        "owner_login": "OxideMod",
+        "owner_url": "https://github.com/OxideMod",
+        "default_branch": "develop",
+        "stargazers_count": 6,
+        "forks_count": 16,
+        "open_issues_count": 0,
+        "created_at": "2020-01-23T02:45:29Z"
+      },
+      "indexed_at": "2026-12-09T00:19:11.505Z"
     },
     {
       "plugin_name": "ProblemCatcher",
