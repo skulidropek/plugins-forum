@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T03:48:48.625Z",
-  "current_author_index": 103,
+  "last_updated": "2026-12-09T20:35:56.799Z",
+  "current_author_index": 151,
   "processed_authors": {
     "djimbou92": {
       "last_processed": "2026-12-08T01:39:02.874Z",
@@ -528,44 +528,44 @@
       "success": true
     },
     "Nogrod": {
-      "last_processed": "2026-11-23T06:52:03.145Z",
+      "last_processed": "2026-12-09T20:17:32.330Z",
       "repositories_found": 1,
       "success": true
     },
     "tolland": {
-      "last_processed": "2026-11-23T06:52:07.819Z",
+      "last_processed": "2026-12-09T20:17:38.324Z",
       "repositories_found": 0,
       "success": true,
       "error": "Skipped - too many repositories (119)"
     },
     "strykes": {
-      "last_processed": "2026-11-23T06:52:21.805Z",
+      "last_processed": "2026-12-09T20:17:52.915Z",
       "repositories_found": 2,
       "success": true
     },
     "ternpixel": {
-      "last_processed": "2026-11-23T06:52:53.772Z",
+      "last_processed": "2026-12-09T20:18:25.291Z",
       "repositories_found": 1,
       "success": true
     },
     "JonathanPorta": {
-      "last_processed": "2026-11-23T06:53:00.088Z",
+      "last_processed": "2026-12-09T20:18:33.083Z",
       "repositories_found": 0,
       "success": true,
       "error": "Skipped - too many repositories (194)"
     },
     "scorpyon": {
-      "last_processed": "2026-11-23T06:53:46.482Z",
+      "last_processed": "2026-12-09T20:19:22.511Z",
       "repositories_found": 1,
       "success": true
     },
     "QuetzalQatl": {
-      "last_processed": "2026-11-23T06:53:59.077Z",
+      "last_processed": "2026-12-09T20:19:35.932Z",
       "repositories_found": 1,
       "success": true
     },
     "pedroivorbgrodrigues": {
-      "last_processed": "2026-11-23T06:54:20.445Z",
+      "last_processed": "2026-12-09T20:19:58.411Z",
       "repositories_found": 2,
       "success": true
     },
@@ -603,7 +603,7 @@
       "error": "Skipped - too many repositories (7748)"
     },
     "Rahulsinghz": {
-      "last_processed": "2026-11-30T07:08:11.320Z",
+      "last_processed": "2026-12-09T20:26:30.110Z",
       "repositories_found": 2,
       "success": true
     },
@@ -629,8 +629,8 @@
       "error": "Skipped - too many repositories (684)"
     },
     "Remod-org": {
-      "last_processed": "2026-12-01T01:38:43.256Z",
-      "repositories_found": 82,
+      "last_processed": "2026-12-09T20:34:27.374Z",
+      "repositories_found": 81,
       "success": true
     },
     "Jake-Rich": {
@@ -740,7 +740,7 @@
       "success": true
     },
     "Crushedice": {
-      "last_processed": "2026-11-24T09:14:00.864Z",
+      "last_processed": "2026-12-09T20:24:48.452Z",
       "repositories_found": 3,
       "success": true
     },
@@ -928,7 +928,7 @@
       "success": true
     },
     "ch3rn1k": {
-      "last_processed": "2026-12-01T01:40:22.334Z",
+      "last_processed": "2026-12-09T20:35:56.799Z",
       "repositories_found": 1,
       "success": true
     },
@@ -978,12 +978,12 @@
       "success": true
     },
     "Mr-Dead2": {
-      "last_processed": "2026-11-23T23:55:55.721Z",
+      "last_processed": "2026-12-09T20:23:35.452Z",
       "repositories_found": 1,
       "success": true
     },
     "gettakaro": {
-      "last_processed": "2026-12-01T01:31:06.954Z",
+      "last_processed": "2026-12-09T20:27:08.874Z",
       "repositories_found": 2,
       "success": true
     },
@@ -1028,7 +1028,7 @@
       "success": true
     },
     "tebexio": {
-      "last_processed": "2026-12-01T01:32:29.375Z",
+      "last_processed": "2026-12-09T20:28:23.073Z",
       "repositories_found": 2,
       "success": true
     },
@@ -1332,12 +1332,12 @@
       "success": true
     },
     "rust-app-io": {
-      "last_processed": "2026-12-01T01:38:47.887Z",
+      "last_processed": "2026-12-09T20:34:31.533Z",
       "repositories_found": 1,
       "success": true
     },
     "admin4eg": {
-      "last_processed": "2026-12-02T01:47:36.435Z",
+      "last_processed": "2026-12-09T20:20:58.577Z",
       "repositories_found": 1,
       "success": true
     },
@@ -1485,7 +1485,7 @@
       "success": true
     },
     "Nikedemos": {
-      "last_processed": "2026-12-01T01:39:57.242Z",
+      "last_processed": "2026-12-09T20:35:34.507Z",
       "repositories_found": 7,
       "success": true
     },
@@ -1795,7 +1795,7 @@
       "success": true
     },
     "Swishhyy": {
-      "last_processed": "2026-11-29T06:26:06.895Z",
+      "last_processed": "2026-12-09T20:22:45.428Z",
       "repositories_found": 3,
       "success": true
     },
@@ -1846,7 +1846,7 @@
       "success": true
     },
     "dfxphoenix": {
-      "last_processed": "2026-12-01T01:30:40.681Z",
+      "last_processed": "2026-12-09T20:26:44.173Z",
       "repositories_found": 3,
       "success": true
     },
@@ -1887,7 +1887,7 @@
       "error": "HTTP 502: Bad Gateway"
     },
     "gjdunga": {
-      "last_processed": "2026-11-24T09:15:43.606Z",
+      "last_processed": "2026-12-09T20:22:56.238Z",
       "repositories_found": 6,
       "success": true
     },
@@ -2270,7 +2270,7 @@
       "success": true
     },
     "gmoddev": {
-      "last_processed": "2026-12-01T01:37:09.289Z",
+      "last_processed": "2026-12-09T20:33:02.287Z",
       "repositories_found": 0,
       "success": true
     },
@@ -2290,7 +2290,7 @@
       "success": true
     },
     "Tomaxikz": {
-      "last_processed": "2026-12-01T01:33:12.410Z",
+      "last_processed": "2026-12-09T20:29:21.323Z",
       "repositories_found": 2,
       "success": true
     },
@@ -2320,7 +2320,7 @@
       "success": true
     },
     "maxijonson": {
-      "last_processed": "2026-12-01T01:34:50.640Z",
+      "last_processed": "2026-12-09T20:30:56.044Z",
       "repositories_found": 4,
       "success": true
     },
@@ -2526,13 +2526,13 @@
       "success": true
     },
     "mtvProof": {
-      "last_processed": "2026-11-30T07:08:15.459Z",
+      "last_processed": "2026-12-09T20:26:34.516Z",
       "repositories_found": 0,
       "success": true
     },
     "Grimm530": {
-      "last_processed": "2026-12-01T01:30:29.859Z",
-      "repositories_found": 1,
+      "last_processed": "2026-12-09T20:23:59.513Z",
+      "repositories_found": 0,
       "success": true
     },
     "Hamunaptra77": {
@@ -2541,10 +2541,10 @@
       "success": true
     },
     "TurtleMcTurtle": {
-      "last_processed": "2026-11-30T07:06:50.555Z",
+      "last_processed": "2026-12-09T20:24:57.119Z",
       "repositories_found": 0,
       "success": true,
-      "error": "Skipped - too many repositories (237)"
+      "error": "Skipped - too many repositories (241)"
     },
     "CrabSerg": {
       "last_processed": "2026-12-02T01:52:09.347Z",
@@ -2608,7 +2608,7 @@
       "error": "Skipped - too many repositories (128)"
     },
     "RustArchon": {
-      "last_processed": "2026-12-01T01:31:35.739Z",
+      "last_processed": "2026-12-09T20:27:32.768Z",
       "repositories_found": 1,
       "success": true
     },
@@ -2618,70 +2618,106 @@
       "success": true
     },
     "Bad3r": {
-      "last_processed": "2026-12-01T01:31:18.026Z",
+      "last_processed": "2026-12-09T20:27:17.679Z",
       "repositories_found": 0,
       "success": true,
-      "error": "Skipped - too many repositories (113)"
+      "error": "Skipped - too many repositories (114)"
     },
     "KopatychUSSR": {
-      "last_processed": "2026-11-30T07:07:22.311Z",
+      "last_processed": "2026-12-09T20:25:47.081Z",
       "repositories_found": 2,
       "success": true
     },
     "larryshowtw": {
-      "last_processed": "2026-12-01T01:40:10.717Z",
+      "last_processed": "2026-12-09T20:35:46.545Z",
       "repositories_found": 1,
       "success": true
     },
     "R-udren": {
-      "last_processed": "2026-12-01T01:39:12.113Z",
+      "last_processed": "2026-12-09T20:34:51.768Z",
       "repositories_found": 2,
       "success": true
     },
     "imurheimofficial": {
-      "last_processed": "2026-11-23T23:41:31.387Z",
+      "last_processed": "2026-12-09T20:23:57.306Z",
       "repositories_found": 1,
       "success": true
     },
     "Russ773": {
-      "last_processed": "2026-12-01T01:31:23.462Z",
+      "last_processed": "2026-12-09T20:27:22.463Z",
       "repositories_found": 2,
       "success": true
     },
     "niposch": {
-      "last_processed": "2026-12-01T01:36:38.050Z",
+      "last_processed": "2026-12-09T20:32:36.451Z",
       "repositories_found": 1,
       "success": true
     },
     "ohhreflex": {
-      "last_processed": "2026-12-01T01:31:39.555Z",
+      "last_processed": "2026-12-09T20:27:36.301Z",
       "repositories_found": 1,
       "success": true
     },
     "ticket-tool-app": {
-      "last_processed": "2026-12-01T01:31:12.400Z",
+      "last_processed": "2026-12-09T20:27:13.997Z",
       "repositories_found": 1,
       "success": true
     },
     "thelooddd": {
-      "last_processed": "2026-12-01T01:30:48.991Z",
+      "last_processed": "2026-12-09T20:26:51.317Z",
       "repositories_found": 1,
       "success": true
     },
     "Mak7Mzh": {
-      "last_processed": "2026-11-30T07:06:42.663Z",
-      "repositories_found": 5,
+      "last_processed": "2026-12-09T20:21:41.404Z",
+      "repositories_found": 6,
       "success": true
     },
     "grimslice": {
-      "last_processed": "2026-11-27T07:30:38.598Z",
+      "last_processed": "2026-12-09T20:25:13.820Z",
       "repositories_found": 0,
       "success": true,
       "error": "Skipped - too many repositories (509)"
     },
     "Complicatons": {
-      "last_processed": "2026-11-27T07:30:22.675Z",
+      "last_processed": "2026-12-09T20:24:14.514Z",
       "repositories_found": 1,
+      "success": true
+    },
+    "kkostyy": {
+      "last_processed": "2026-12-09T20:20:44.656Z",
+      "repositories_found": 1,
+      "success": true
+    },
+    "kwy404": {
+      "last_processed": "2026-12-09T20:21:09.232Z",
+      "repositories_found": 0,
+      "success": true,
+      "error": "Skipped - too many repositories (271)"
+    },
+    "savrius-sh": {
+      "last_processed": "2026-12-09T20:21:31.483Z",
+      "repositories_found": 1,
+      "success": true
+    },
+    "kaiquedupix-max": {
+      "last_processed": "2026-12-09T20:22:09.319Z",
+      "repositories_found": 2,
+      "success": true
+    },
+    "yukkayho": {
+      "last_processed": "2026-12-09T20:22:15.513Z",
+      "repositories_found": 1,
+      "success": true
+    },
+    "PizzaParker07": {
+      "last_processed": "2026-12-09T20:23:17.480Z",
+      "repositories_found": 1,
+      "success": true
+    },
+    "Igor-lab-colab": {
+      "last_processed": "2026-12-09T20:23:53.039Z",
+      "repositories_found": 2,
       "success": true
     }
   },
@@ -4213,6 +4249,15 @@
     "Complicatons/rust-legacy-browser-open",
     "Swishhyy/Swishhyys-Rust-Plugins",
     "ThePitereq/rust-admin-panel",
-    "collectVood/Oxide.CSharp"
+    "collectVood/Oxide.CSharp",
+    "kkostyy/ashwine_studio",
+    "savrius-sh/PrismCart_plugin",
+    "Mak7Mzh/ChatAPIHelper",
+    "kaiquedupix-max/Guerrafira-railway",
+    "kaiquedupix-max/vorkenAc",
+    "yukkayho/RustApp-full",
+    "PizzaParker07/SliceLoot-HandMade",
+    "Igor-lab-colab/FerryBoss",
+    "Igor-lab-colab/SuperWrap"
   ]
 }
