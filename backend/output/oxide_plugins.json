@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T02:03:57.181Z",
+  "generated_at": "2026-12-10T16:24:11.531Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41314,
+  "count": 41317,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,81 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "CustomEntities",
+      "plugin_author": "Nikedemos",
+      "language": "C#",
+      "file": {
+        "path": "CustomEntities.cs",
+        "html_url": "https://github.com/Nikedemos/Custom-Entities/blob/4fbddb20ffd30d6780919e735980725acd9c03c1/CustomEntities.cs",
+        "raw_url": "https://raw.githubusercontent.com/Nikedemos/Custom-Entities/main/CustomEntities.cs",
+        "sha": "e99f0c41053891c4a672f49d29f7e880772301a5"
+      },
+      "repository": {
+        "full_name": "Nikedemos/Custom-Entities",
+        "name": "Custom-Entities",
+        "html_url": "https://github.com/Nikedemos/Custom-Entities",
+        "description": "A robust framework for registering, spawning, loading and saving entity prefabs",
+        "owner_login": "Nikedemos",
+        "owner_url": "https://github.com/Nikedemos",
+        "default_branch": "main",
+        "stargazers_count": 7,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2023-07-15T14:08:49Z"
+      },
+      "indexed_at": "2026-12-10T16:22:47.773Z"
+    },
+    {
+      "plugin_name": "MStats",
+      "plugin_author": "Limmek",
+      "language": "C#",
+      "file": {
+        "path": "MStats.cs",
+        "html_url": "https://github.com/Limmek/MStats-for-rust/blob/931adf040b3cb9496b156e890361f6e5215a3f72/MStats.cs",
+        "raw_url": "https://raw.githubusercontent.com/Limmek/MStats-for-rust/master/MStats.cs",
+        "sha": "a2331df8b9bae0ee3e34d28a74afab79b400ab6f"
+      },
+      "repository": {
+        "full_name": "Limmek/MStats-for-rust",
+        "name": "MStats-for-rust",
+        "html_url": "https://github.com/Limmek/MStats-for-rust",
+        "description": "Logs player statistics and other server stuff to MySql",
+        "owner_login": "Limmek",
+        "owner_url": "https://github.com/Limmek",
+        "default_branch": "master",
+        "stargazers_count": 7,
+        "forks_count": 3,
+        "open_issues_count": 1,
+        "created_at": "2016-07-20T15:53:55Z"
+      },
+      "indexed_at": "2026-12-10T16:22:46.969Z"
+    },
+    {
+      "plugin_name": "RZombiesReworked",
+      "plugin_author": "Swishhyy",
+      "language": "C#",
+      "file": {
+        "path": "RZombiesReworked/RZombiesReworked.cs",
+        "html_url": "https://github.com/Swishhyy/Swishhyys-Rust-Plugins/blob/9af901deca2153be8cf199797cceec9821201a35/RZombiesReworked/RZombiesReworked.cs",
+        "raw_url": "https://raw.githubusercontent.com/Swishhyy/Swishhyys-Rust-Plugins/main/RZombiesReworked/RZombiesReworked.cs",
+        "sha": "9981c626cf2b136981da52038ebbfcbd472d1575"
+      },
+      "repository": {
+        "full_name": "Swishhyy/Swishhyys-Rust-Plugins",
+        "name": "Swishhyys-Rust-Plugins",
+        "html_url": "https://github.com/Swishhyy/Swishhyys-Rust-Plugins",
+        "description": null,
+        "owner_login": "Swishhyy",
+        "owner_url": "https://github.com/Swishhyy",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-11-26T15:51:56Z"
+      },
+      "indexed_at": "2026-12-10T16:22:14.570Z"
     },
     {
       "plugin_name": "VipKits",
