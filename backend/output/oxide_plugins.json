@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T11:57:06.576Z",
+  "generated_at": "2026-12-10T02:03:57.181Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41311,
+  "count": 41314,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,81 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "VipKits",
+      "plugin_author": "kaiquedupix-max",
+      "language": "C#",
+      "file": {
+        "path": "artifacts/api-server/assets/VipKits.cs",
+        "html_url": "https://github.com/kaiquedupix-max/Guerrafira-railway/blob/7744ef929185c93f30140241b45f55f9e42c5fd3/artifacts/api-server/assets/VipKits.cs",
+        "raw_url": "https://raw.githubusercontent.com/kaiquedupix-max/Guerrafira-railway/main/artifacts/api-server/assets/VipKits.cs",
+        "sha": "70de4cdcf69b7b9c5a674e0863849f72bdf1578d"
+      },
+      "repository": {
+        "full_name": "kaiquedupix-max/Guerrafira-railway",
+        "name": "Guerrafira-railway",
+        "html_url": "https://github.com/kaiquedupix-max/Guerrafira-railway",
+        "description": null,
+        "owner_login": "kaiquedupix-max",
+        "owner_url": "https://github.com/kaiquedupix-max",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 3,
+        "created_at": "2026-08-11T23:36:30Z"
+      },
+      "indexed_at": "2026-12-10T02:03:39.808Z"
+    },
+    {
+      "plugin_name": "MisfitsInk",
+      "plugin_author": "ezdoggydog",
+      "language": "C#",
+      "file": {
+        "path": "plugins/MisfitsInk.cs",
+        "html_url": "https://github.com/ezdoggydog/celestialmisfits-site/blob/4c269bb84f8f53995188ae3b26329703eebf9f22/plugins/MisfitsInk.cs",
+        "raw_url": "https://raw.githubusercontent.com/ezdoggydog/celestialmisfits-site/main/plugins/MisfitsInk.cs",
+        "sha": "763d6446b65354ebe06b6d3131a0edaac6f434e7"
+      },
+      "repository": {
+        "full_name": "ezdoggydog/celestialmisfits-site",
+        "name": "celestialmisfits-site",
+        "html_url": "https://github.com/ezdoggydog/celestialmisfits-site",
+        "description": "Web pages for Celestial Misfits Rust server.",
+        "owner_login": "ezdoggydog",
+        "owner_url": "https://github.com/ezdoggydog",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2026-10-18T17:15:48Z"
+      },
+      "indexed_at": "2026-12-10T02:03:23.884Z"
+    },
+    {
+      "plugin_name": "VipKits",
+      "plugin_author": "kaiquedupix-max",
+      "language": "C#",
+      "file": {
+        "path": "rust-plugins/VipKits.cs",
+        "html_url": "https://github.com/kaiquedupix-max/Guerrafira-railway/blob/7744ef929185c93f30140241b45f55f9e42c5fd3/rust-plugins/VipKits.cs",
+        "raw_url": "https://raw.githubusercontent.com/kaiquedupix-max/Guerrafira-railway/main/rust-plugins/VipKits.cs",
+        "sha": "70de4cdcf69b7b9c5a674e0863849f72bdf1578d"
+      },
+      "repository": {
+        "full_name": "kaiquedupix-max/Guerrafira-railway",
+        "name": "Guerrafira-railway",
+        "html_url": "https://github.com/kaiquedupix-max/Guerrafira-railway",
+        "description": null,
+        "owner_login": "kaiquedupix-max",
+        "owner_url": "https://github.com/kaiquedupix-max",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 3,
+        "created_at": "2026-08-11T23:36:30Z"
+      },
+      "indexed_at": "2026-12-10T02:02:29.259Z"
     },
     {
       "plugin_name": "Shop",
