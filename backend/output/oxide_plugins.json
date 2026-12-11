@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T16:24:11.531Z",
+  "generated_at": "2026-12-11T08:14:25.332Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41317,
+  "count": 41323,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,156 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "RustApp",
+      "plugin_author": "rust-app-io",
+      "language": "C#",
+      "file": {
+        "path": "plugins/rust/RustApp.cs",
+        "html_url": "https://github.com/rust-app-io/plugin/blob/dbff4e9783223d415f0bd4af78313212084b6fb7/plugins/rust/RustApp.cs",
+        "raw_url": "https://raw.githubusercontent.com/rust-app-io/plugin/main/plugins/rust/RustApp.cs",
+        "sha": "ba2c0d816f07e33efe5a6f4bbfd8326a87e0d6bc"
+      },
+      "repository": {
+        "full_name": "rust-app-io/plugin",
+        "name": "plugin",
+        "html_url": "https://github.com/rust-app-io/plugin",
+        "description": "RUST plugin for connecting and ensuring the complete functionality of the RustApp service.",
+        "owner_login": "rust-app-io",
+        "owner_url": "https://github.com/rust-app-io",
+        "default_branch": "main",
+        "stargazers_count": 4,
+        "forks_count": 9,
+        "open_issues_count": 0,
+        "created_at": "2023-10-03T16:25:12Z"
+      },
+      "indexed_at": "2026-12-11T08:14:03.563Z"
+    },
+    {
+      "plugin_name": "Minigames",
+      "plugin_author": "kkostyy",
+      "language": "C#",
+      "file": {
+        "path": "plugins/Minigames.cs",
+        "html_url": "https://github.com/kkostyy/ashwine_studio/blob/c0f468c7602e3207d93a76ecb384b2a84b6a5486/plugins/Minigames.cs",
+        "raw_url": "https://raw.githubusercontent.com/kkostyy/ashwine_studio/main/plugins/Minigames.cs",
+        "sha": "ea0e7bc97b8eeef1c20c3ada8829434cc9b6acba"
+      },
+      "repository": {
+        "full_name": "kkostyy/ashwine_studio",
+        "name": "ashwine_studio",
+        "html_url": "https://github.com/kkostyy/ashwine_studio",
+        "description": null,
+        "owner_login": "kkostyy",
+        "owner_url": "https://github.com/kkostyy",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2026-11-24T20:03:14Z"
+      },
+      "indexed_at": "2026-12-11T08:13:24.747Z"
+    },
+    {
+      "plugin_name": "AimTrain",
+      "plugin_author": "kkostyy",
+      "language": "C#",
+      "file": {
+        "path": "plugins/AimTrain.cs",
+        "html_url": "https://github.com/kkostyy/ashwine_studio/blob/c0f468c7602e3207d93a76ecb384b2a84b6a5486/plugins/AimTrain.cs",
+        "raw_url": "https://raw.githubusercontent.com/kkostyy/ashwine_studio/main/plugins/AimTrain.cs",
+        "sha": "933a1d18de01677205bc44c83588c298a2395a12"
+      },
+      "repository": {
+        "full_name": "kkostyy/ashwine_studio",
+        "name": "ashwine_studio",
+        "html_url": "https://github.com/kkostyy/ashwine_studio",
+        "description": null,
+        "owner_login": "kkostyy",
+        "owner_url": "https://github.com/kkostyy",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2026-11-24T20:03:14Z"
+      },
+      "indexed_at": "2026-12-11T08:13:23.349Z"
+    },
+    {
+      "plugin_name": "MagicCore",
+      "plugin_author": "magic-services-co",
+      "language": "C#",
+      "file": {
+        "path": "backend/resources/oxide-plugin/MagicCore.cs",
+        "html_url": "https://github.com/magic-services-co/rust-template/blob/2f9dd4132c7f71346627fc6e640a1ec0ea6a22ee/backend/resources/oxide-plugin/MagicCore.cs",
+        "raw_url": "https://raw.githubusercontent.com/magic-services-co/rust-template/Production/backend/resources/oxide-plugin/MagicCore.cs",
+        "sha": "96a2507673df0fb072f5d163ba7867402b2c71e7"
+      },
+      "repository": {
+        "full_name": "magic-services-co/rust-template",
+        "name": "rust-template",
+        "html_url": "https://github.com/magic-services-co/rust-template",
+        "description": null,
+        "owner_login": "magic-services-co",
+        "owner_url": "https://github.com/magic-services-co",
+        "default_branch": "Production",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2025-07-13T01:11:21Z"
+      },
+      "indexed_at": "2026-12-11T08:12:44.277Z"
+    },
+    {
+      "plugin_name": "Ranked",
+      "plugin_author": "kkostyy",
+      "language": "C#",
+      "file": {
+        "path": "plugins/Ranked.cs",
+        "html_url": "https://github.com/kkostyy/ashwine_studio/blob/c0f468c7602e3207d93a76ecb384b2a84b6a5486/plugins/Ranked.cs",
+        "raw_url": "https://raw.githubusercontent.com/kkostyy/ashwine_studio/main/plugins/Ranked.cs",
+        "sha": "d2d178a211d7f4066d2cc3a00331e3b8fe104a27"
+      },
+      "repository": {
+        "full_name": "kkostyy/ashwine_studio",
+        "name": "ashwine_studio",
+        "html_url": "https://github.com/kkostyy/ashwine_studio",
+        "description": null,
+        "owner_login": "kkostyy",
+        "owner_url": "https://github.com/kkostyy",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2026-11-24T20:03:14Z"
+      },
+      "indexed_at": "2026-12-11T08:12:32.147Z"
+    },
+    {
+      "plugin_name": "ZLevelsRemastered",
+      "plugin_author": "MONaH-Rasta",
+      "language": "C#",
+      "file": {
+        "path": "ZLevelsRemastered.cs",
+        "html_url": "https://github.com/MONaH-Rasta/ZLevelsRemastered/blob/f0e1f8f0388b51077c4c9bd344083a90a3a05259/ZLevelsRemastered.cs",
+        "raw_url": "https://raw.githubusercontent.com/MONaH-Rasta/ZLevelsRemastered/main/ZLevelsRemastered.cs",
+        "sha": "7e628b59644ecc77c11122e8c7da2faa3a2b873c"
+      },
+      "repository": {
+        "full_name": "MONaH-Rasta/ZLevelsRemastered",
+        "name": "ZLevelsRemastered",
+        "html_url": "https://github.com/MONaH-Rasta/ZLevelsRemastered",
+        "description": "Oxide plugin for Rust. Allows player to level up 5 different skills (Mining, Woodcutting, Crafting, Skinning, Aquire).",
+        "owner_login": "MONaH-Rasta",
+        "owner_url": "https://github.com/MONaH-Rasta",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2023-11-14T12:17:45Z"
+      },
+      "indexed_at": "2026-12-11T08:12:27.419Z"
     },
     {
       "plugin_name": "CustomEntities",
