@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T16:30:56.102Z",
-  "count": 153,
+  "generated_at": "2026-12-11T17:46:43.702Z",
+  "count": 155,
   "repositories": [
     "13dasd123/Rust-School-Plugins",
     "13dasd123/RustPluginsDumpWithAI",
@@ -52,6 +52,7 @@
     "ShiroKSH/rust-plugins",
     "ToastyToast25/Skinbox",
     "VisEntities/NoGibs",
+    "VoodooCor/NpcSpawnAutoManager",
     "VoodooCor/rust-server-plugins",
     "Wakanda1519/RUST-Plugins-from-AI",
     "WeirdPhrog/Carbon",
@@ -65,6 +66,7 @@
     "Zackslay/RustStats",
     "abolfazl3133/leaked_new_rust_plugins_AI_Dumped",
     "aethyriion/gaming-platform",
+    "birdenly/NC-handlers",
     "build6477-ship-it/RustPluginsDumpWithAI",
     "collectVood/uMod-Plugins",
     "collectVood/uModPlugins",
