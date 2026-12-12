@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T08:14:25.332Z",
+  "generated_at": "2026-12-12T01:52:42.814Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41323,
+  "count": 41336,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,331 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "TakaroConnector",
+      "plugin_author": "gettakaro",
+      "language": "C#",
+      "file": {
+        "path": "games/rust/mod/TakaroConnector.cs",
+        "html_url": "https://github.com/gettakaro/connectors/blob/e15bfef32fdc424e798ecf31718e968883c3c46e/games/rust/mod/TakaroConnector.cs",
+        "raw_url": "https://raw.githubusercontent.com/gettakaro/connectors/main/games/rust/mod/TakaroConnector.cs",
+        "sha": "11fcf1c40c95d8ac0aef2f9d835f5d5f0e4ff1ea"
+      },
+      "repository": {
+        "full_name": "gettakaro/connectors",
+        "name": "connectors",
+        "html_url": "https://github.com/gettakaro/connectors",
+        "description": "Official Takaro game connectors",
+        "owner_login": "gettakaro",
+        "owner_url": "https://github.com/gettakaro",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2026-04-12T06:48:42Z"
+      },
+      "indexed_at": "2026-12-12T01:52:18.728Z"
+    },
+    {
+      "plugin_name": "AdvancedItemCrafting",
+      "plugin_author": "molokatanPrivate",
+      "language": "C#",
+      "file": {
+        "path": "AdvancedItemCrafting.cs",
+        "html_url": "https://github.com/molokatanPrivate/advanced-item-crafting/blob/cc2401fd4cd9aea498ddf3035645ef311906ce81/AdvancedItemCrafting.cs",
+        "raw_url": "https://raw.githubusercontent.com/molokatanPrivate/advanced-item-crafting/main/AdvancedItemCrafting.cs",
+        "sha": "a5d822d17fe213865a5c8f2fb2edc0fb9e2d493b"
+      },
+      "repository": {
+        "full_name": "molokatanPrivate/advanced-item-crafting",
+        "name": "advanced-item-crafting",
+        "html_url": "https://github.com/molokatanPrivate/advanced-item-crafting",
+        "description": "User Interface and advanced crafting options for Item Perks and Epic Loot",
+        "owner_login": "molokatanPrivate",
+        "owner_url": "https://github.com/molokatanPrivate",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2024-10-09T01:27:11Z"
+      },
+      "indexed_at": "2026-12-12T01:52:18.191Z"
+    },
+    {
+      "plugin_name": "CopyPaste",
+      "plugin_author": "MrBlue",
+      "language": "C#",
+      "file": {
+        "path": "CopyPaste.cs",
+        "html_url": "https://github.com/MrBlue/CopyPaste/blob/981832699294b8b297774f71048f39e88848d8b4/CopyPaste.cs",
+        "raw_url": "https://raw.githubusercontent.com/MrBlue/CopyPaste/master/CopyPaste.cs",
+        "sha": "f91c7de243ba7aea057d5f39e775f3632c3feb85"
+      },
+      "repository": {
+        "full_name": "MrBlue/CopyPaste",
+        "name": "CopyPaste",
+        "html_url": "https://github.com/MrBlue/CopyPaste",
+        "description": null,
+        "owner_login": "MrBlue",
+        "owner_url": "https://github.com/MrBlue",
+        "default_branch": "master",
+        "stargazers_count": 0,
+        "forks_count": 2,
+        "open_issues_count": 1,
+        "created_at": "2024-06-30T20:34:41Z"
+      },
+      "indexed_at": "2026-12-12T01:52:17.094Z"
+    },
+    {
+      "plugin_name": "DangerousTreasures",
+      "plugin_author": "MONaH-Rasta",
+      "language": "C#",
+      "file": {
+        "path": "DangerousTreasures.cs",
+        "html_url": "https://github.com/MONaH-Rasta/DangerousTreasures/blob/7dcaf86ccf7337ce638287885e18ee17b8c11e81/DangerousTreasures.cs",
+        "raw_url": "https://raw.githubusercontent.com/MONaH-Rasta/DangerousTreasures/main/DangerousTreasures.cs",
+        "sha": "81f12862cc9596fbcff8f662495145a25148f93b"
+      },
+      "repository": {
+        "full_name": "MONaH-Rasta/DangerousTreasures",
+        "name": "DangerousTreasures",
+        "html_url": "https://github.com/MONaH-Rasta/DangerousTreasures",
+        "description": "Oxide plugin for Rust. Dangerous event with treasure chests.",
+        "owner_login": "MONaH-Rasta",
+        "owner_url": "https://github.com/MONaH-Rasta",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2023-11-14T10:09:07Z"
+      },
+      "indexed_at": "2026-12-12T01:51:20.499Z"
+    },
+    {
+      "plugin_name": "BuildServer",
+      "plugin_author": "kkostyy",
+      "language": "C#",
+      "file": {
+        "path": "plugins/BuildServer.cs",
+        "html_url": "https://github.com/kkostyy/ashwine_studio/blob/c0f468c7602e3207d93a76ecb384b2a84b6a5486/plugins/BuildServer.cs",
+        "raw_url": "https://raw.githubusercontent.com/kkostyy/ashwine_studio/main/plugins/BuildServer.cs",
+        "sha": "8cfd1c1d80ffffa4bbf7bb725df490a49efdb53d"
+      },
+      "repository": {
+        "full_name": "kkostyy/ashwine_studio",
+        "name": "ashwine_studio",
+        "html_url": "https://github.com/kkostyy/ashwine_studio",
+        "description": null,
+        "owner_login": "kkostyy",
+        "owner_url": "https://github.com/kkostyy",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2026-11-24T20:03:14Z"
+      },
+      "indexed_at": "2026-12-12T01:51:00.732Z"
+    },
+    {
+      "plugin_name": "TruePVE",
+      "plugin_author": "MONaH-Rasta",
+      "language": "C#",
+      "file": {
+        "path": "TruePVE.cs",
+        "html_url": "https://github.com/MONaH-Rasta/TruePVE/blob/73fbb91bfe86aa2f50a3ae65f950438cb6e79591/TruePVE.cs",
+        "raw_url": "https://raw.githubusercontent.com/MONaH-Rasta/TruePVE/main/TruePVE.cs",
+        "sha": "548ba6d412bbf1ae1909724d575c09325c68daff"
+      },
+      "repository": {
+        "full_name": "MONaH-Rasta/TruePVE",
+        "name": "TruePVE",
+        "html_url": "https://github.com/MONaH-Rasta/TruePVE",
+        "description": "Oxide plugin for Rust. Better PVE/PVP implementation.",
+        "owner_login": "MONaH-Rasta",
+        "owner_url": "https://github.com/MONaH-Rasta",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2023-11-14T12:13:58Z"
+      },
+      "indexed_at": "2026-12-12T01:50:57.569Z"
+    },
+    {
+      "plugin_name": "RustCheck",
+      "plugin_author": "yukkayho",
+      "language": "C#",
+      "file": {
+        "path": "local/RustCheck.cs",
+        "html_url": "https://github.com/yukkayho/RustApp-full/blob/64a60427e4f89357075e7f8b7dbbcf27f55a5fa2/local/RustCheck.cs",
+        "raw_url": "https://raw.githubusercontent.com/yukkayho/RustApp-full/main/local/RustCheck.cs",
+        "sha": "d6299a25b9039bd04b9b1f585a384fa8d5b58f2a"
+      },
+      "repository": {
+        "full_name": "yukkayho/RustApp-full",
+        "name": "RustApp-full",
+        "html_url": "https://github.com/yukkayho/RustApp-full",
+        "description": null,
+        "owner_login": "yukkayho",
+        "owner_url": "https://github.com/yukkayho",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "created_at": "2026-11-15T09:47:45Z"
+      },
+      "indexed_at": "2026-12-12T01:50:36.138Z"
+    },
+    {
+      "plugin_name": "RustCheck",
+      "plugin_author": "yukkayho",
+      "language": "C#",
+      "file": {
+        "path": "RustCheck.cs",
+        "html_url": "https://github.com/yukkayho/RustApp-full/blob/64a60427e4f89357075e7f8b7dbbcf27f55a5fa2/RustCheck.cs",
+        "raw_url": "https://raw.githubusercontent.com/yukkayho/RustApp-full/main/RustCheck.cs",
+        "sha": "c761f9099a66c652c7967546215684fca0ef6fa1"
+      },
+      "repository": {
+        "full_name": "yukkayho/RustApp-full",
+        "name": "RustApp-full",
+        "html_url": "https://github.com/yukkayho/RustApp-full",
+        "description": null,
+        "owner_login": "yukkayho",
+        "owner_url": "https://github.com/yukkayho",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "created_at": "2026-11-15T09:47:45Z"
+      },
+      "indexed_at": "2026-12-12T01:50:23.050Z"
+    },
+    {
+      "plugin_name": "CopyPaste",
+      "plugin_author": "MONaH-Rasta",
+      "language": "C#",
+      "file": {
+        "path": "CopyPaste.cs",
+        "html_url": "https://github.com/MONaH-Rasta/CopyPaste/blob/ed764d93d617ce98c16cbb868b03e392964a3aff/CopyPaste.cs",
+        "raw_url": "https://raw.githubusercontent.com/MONaH-Rasta/CopyPaste/main/CopyPaste.cs",
+        "sha": "741af86962b5a135729e240251cd1839e6f86d32"
+      },
+      "repository": {
+        "full_name": "MONaH-Rasta/CopyPaste",
+        "name": "CopyPaste",
+        "html_url": "https://github.com/MONaH-Rasta/CopyPaste",
+        "description": "Oxide plugin for Rust. Copy and paste your buildings to save them or move them",
+        "owner_login": "MONaH-Rasta",
+        "owner_url": "https://github.com/MONaH-Rasta",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2024-10-03T19:08:45Z"
+      },
+      "indexed_at": "2026-12-12T01:50:16.530Z"
+    },
+    {
+      "plugin_name": "TebexPlugin",
+      "plugin_author": "tebexio",
+      "language": "C#",
+      "file": {
+        "path": "TebexPlugin.cs",
+        "html_url": "https://github.com/tebexio/Tebex-Rust/blob/c0950a994a4c984f8ddace7d7d64f2d66b31e242/TebexPlugin.cs",
+        "raw_url": "https://raw.githubusercontent.com/tebexio/Tebex-Rust/main/TebexPlugin.cs",
+        "sha": "7f0564a069b1b346ab2f20820dd8166214c1b2ef"
+      },
+      "repository": {
+        "full_name": "tebexio/Tebex-Rust",
+        "name": "Tebex-Rust",
+        "html_url": "https://github.com/tebexio/Tebex-Rust",
+        "description": "In-game monetization plugin for Rust",
+        "owner_login": "tebexio",
+        "owner_url": "https://github.com/tebexio",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2023-08-29T15:48:31Z"
+      },
+      "indexed_at": "2026-12-12T01:50:14.989Z"
+    },
+    {
+      "plugin_name": "AdminModule.Tabs.Plugins",
+      "plugin_author": "CarbonCommunity",
+      "language": "C#",
+      "file": {
+        "path": "src/Carbon.Components/Carbon.Common/src/Carbon/Modules/AdminModule/AdminModule.Tabs.Plugins.cs",
+        "html_url": "https://github.com/CarbonCommunity/Carbon/blob/6bb8c0eef4c1781d9747c34f4985e13e2f880548/src/Carbon.Components/Carbon.Common/src/Carbon/Modules/AdminModule/AdminModule.Tabs.Plugins.cs",
+        "raw_url": "https://raw.githubusercontent.com/CarbonCommunity/Carbon/develop/src/Carbon.Components/Carbon.Common/src/Carbon/Modules/AdminModule/AdminModule.Tabs.Plugins.cs",
+        "sha": "95ea9a8df32121d66d7e72e68f9239947f2c6c13"
+      },
+      "repository": {
+        "full_name": "CarbonCommunity/Carbon",
+        "name": "Carbon",
+        "html_url": "https://github.com/CarbonCommunity/Carbon",
+        "description": "Carbon is a self-updating, lightweight, intelligent mod loader for Rust utilizing the latest C# and Harmony for the best performance and stability possible, fully compatible with Oxide.",
+        "owner_login": "CarbonCommunity",
+        "owner_url": "https://github.com/CarbonCommunity",
+        "default_branch": "develop",
+        "stargazers_count": 77,
+        "forks_count": 21,
+        "open_issues_count": 0,
+        "created_at": "2022-08-27T03:44:48Z"
+      },
+      "indexed_at": "2026-12-12T01:49:58.379Z"
+    },
+    {
+      "plugin_name": "DynamicPVP",
+      "plugin_author": "HunterZ",
+      "language": "C#",
+      "file": {
+        "path": "DynamicPVP.cs",
+        "html_url": "https://github.com/HunterZ/rustmods/blob/ad2b0239eb2392eaaa9a1b8abe3cc23eec966690/DynamicPVP.cs",
+        "raw_url": "https://raw.githubusercontent.com/HunterZ/rustmods/main/DynamicPVP.cs",
+        "sha": "ace2d68671e82dce1a6e832406abc1f2133673a9"
+      },
+      "repository": {
+        "full_name": "HunterZ/rustmods",
+        "name": "rustmods",
+        "html_url": "https://github.com/HunterZ/rustmods",
+        "description": "Mods for the PC game Rust",
+        "owner_login": "HunterZ",
+        "owner_url": "https://github.com/HunterZ",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 13,
+        "created_at": "2023-12-07T02:52:55Z"
+      },
+      "indexed_at": "2026-12-12T01:49:31.164Z"
+    },
+    {
+      "plugin_name": "RSurvivalStore",
+      "plugin_author": "admin4eg",
+      "language": "C#",
+      "file": {
+        "path": "RSurvivalStore/RSurvivalStore.cs",
+        "html_url": "https://github.com/admin4eg/survivalshop-rust/blob/b6d57e762a398d45ee4e54939e98fd14c3b7ea96/RSurvivalStore/RSurvivalStore.cs",
+        "raw_url": "https://raw.githubusercontent.com/admin4eg/survivalshop-rust/main/RSurvivalStore/RSurvivalStore.cs",
+        "sha": "d31907a40d16c9dc5242569fefd64fd323ed9158"
+      },
+      "repository": {
+        "full_name": "admin4eg/survivalshop-rust",
+        "name": "survivalshop-rust",
+        "html_url": "https://github.com/admin4eg/survivalshop-rust",
+        "description": null,
+        "owner_login": "admin4eg",
+        "owner_url": "https://github.com/admin4eg",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2022-05-06T09:43:49Z"
+      },
+      "indexed_at": "2026-12-12T01:48:34.804Z"
     },
     {
       "plugin_name": "RustApp",
