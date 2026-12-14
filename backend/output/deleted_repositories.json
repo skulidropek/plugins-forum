@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T15:41:46.724Z",
-  "count": 155,
+  "generated_at": "2026-12-14T17:06:02.446Z",
+  "count": 161,
   "repositories": [
     "13dasd123/Rust-School-Plugins",
     "13dasd123/RustPluginsDumpWithAI",
@@ -87,7 +87,13 @@
     "fuflik52/plugins-forum-main3",
     "fuflik52/rustt",
     "fuflik52/umod-plugins",
+    "gjdunga/ModernInfoPanel",
+    "gjdunga/ModernItemBlocker",
+    "gjdunga/ModernNoCupboardDecay",
+    "gjdunga/NitroBoostLinker",
     "gjdunga/Oxide.Rust",
+    "gjdunga/PVEDamageGuard",
+    "gjdunga/bottomlesswater",
     "greggianbayocboc/rust-simple-mods",
     "its-snapple/Carbon.Common",
     "its-snapple/Carbon.Modules",
