@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "currentVariant": 21,
-  "currentPage": 5,
+  "currentPage": 9,
   "seenKeys": {
     "strykes/Oxide2Plugins#Legacy/Fly.cs#74888b86ca6c148134d58abb385afe5f6ed78d9c": true,
     "strykes/Oxide2Plugins#CSharp/Save.cs#8bcf52ae7d76438123ddd4b7d2e6f9e5c3ec8b92": true,
@@ -6531,7 +6531,10 @@
     "13dasd123/SlivPlugins#KillerName.cs#d7b31cdf686cea21757b8413ee271af4829db540": true,
     "djacidfx/Rust-Server-Installer#academy/projects/P29-PluginBridge/PluginBridge.cs#61fa508c60f13fcdb57ce3dbfc5d6c97634348ed": true,
     "djacidfx/Rust-Server-Installer#Plugin_Academy/downloads/lessons/L009/StringTour.cs#5f430ce2fabf60ea8a386f47c020f170ee1eebbc": true,
-    "djacidfx/Rust-Server-Installer#Plugin_Academy/downloads/projects/p03-welcome-messages/WelcomeMessages.cs#6395c00cfefd39481ac0c11e9cb82b75e44863c8": true
+    "djacidfx/Rust-Server-Installer#Plugin_Academy/downloads/projects/p03-welcome-messages/WelcomeMessages.cs#6395c00cfefd39481ac0c11e9cb82b75e44863c8": true,
+    "djacidfx/Rust-Server-Installer#academy/projects/P15-KillDeathTracker/KillDeathTracker.cs#4d32d1468a3cfbea43a3d5a1e07531e9134ebbf2": true,
+    "djacidfx/Rust-Server-Installer#Plugin_Academy/downloads/lessons/L028/HelloWorld.cs#77108e86e396c016c8d4ce2b7be00863acb7fafa": true,
+    "djacidfx/Rust-Server-Installer#Plugin_Academy/downloads/projects/p11-player-statistics/PlayerStats.cs#b51d4de9e5dc46bee82e20237e9e150403ed6834": true
   },
   "repoCache": {
     "chucklenugget/imperium": {
