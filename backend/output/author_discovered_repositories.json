@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T05:31:25.496Z",
+  "generated_at": "2026-12-17T13:01:31.325Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1537,
+  "count": 1539,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -1284,6 +1284,8 @@
     "leo-lizi/rust-bloodhunt",
     "liam-wiltshire/Tebex-Oxide",
     "luang93/marola-rustbr",
+    "magic-services-co/Better-Loot",
+    "magic-services-co/rust-template",
     "manuelbpc/ALTF4-Rust",
     "matbyte-com/vyhub-umod",
     "math280h/Oxide-ChatManager",
