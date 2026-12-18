@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T08:13:34.863Z",
-  "count": 161,
+  "generated_at": "2026-12-18T07:54:14.264Z",
+  "count": 162,
   "repositories": [
     "13dasd123/Rust-School-Plugins",
     "13dasd123/RustPluginsDumpWithAI",
@@ -94,6 +94,7 @@
     "gjdunga/Oxide.Rust",
     "gjdunga/PVEDamageGuard",
     "gjdunga/bottomlesswater",
+    "gjdunga/rust-plugin-standard",
     "greggianbayocboc/rust-simple-mods",
     "its-snapple/Carbon.Common",
     "its-snapple/Carbon.Modules",
