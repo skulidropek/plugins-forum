@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "currentVariant": 24,
-  "currentPage": 6,
+  "currentPage": 8,
   "seenKeys": {
     "strykes/Oxide2Plugins#Legacy/Fly.cs#74888b86ca6c148134d58abb385afe5f6ed78d9c": true,
     "strykes/Oxide2Plugins#CSharp/Save.cs#8bcf52ae7d76438123ddd4b7d2e6f9e5c3ec8b92": true,
@@ -6608,7 +6608,22 @@
     "heymeepo/Decompiled-Assemblies#Oxide.Rust/Oxide.Plugins/RustPlugin.cs#bf8251f924c5c5c592e8dee66c78b8c15798e4b9": true,
     "TurkLee/Decompiled-Assemblies#Oxide.Rust/Oxide.Plugins/RustPlugin.cs#bf8251f924c5c5c592e8dee66c78b8c15798e4b9": true,
     "grimslice/rust-template#plugins/HelloWorld/HelloWorld.cs#9523a993dfc0b62c93af8d2643f5d75a4c152763": true,
-    "atlas-rust-servers/ilovepatatos-extension#src/IlovepatatosExt/Cycles/WeeklyCycles.cs#9b8456ed33f1783fe3d0165b02848228a7d77dfd": true
+    "atlas-rust-servers/ilovepatatos-extension#src/IlovepatatosExt/Cycles/WeeklyCycles.cs#9b8456ed33f1783fe3d0165b02848228a7d77dfd": true,
+    "KopatychUSSR/umod-pluigns-dataset#plugins/B/BuildingBlockGUI/BuildingBlockGUI.cs#85d33762d1ad87dcb2a9d682a8d7af88418818bb": true,
+    "Rahulsinghz/oxideplugins#rust/ScubaSteve.cs#e22691a528a42f1bf2ac499c76969e77600a7335": true,
+    "Rahulsinghz/oxideplugins#rust legacy/StructureLimiter.cs#53cd6e620441555fc73cb0019b85c0d818819dfd": true,
+    "alexanderndev/oxideplugins#rust/BuildingPrivileges.cs#9d0cae5ec63bc25556caa1802a8074d7be4d0cdb": true,
+    "Willdiedog/oxideplugins#rust/BuildingPrivileges.cs#9d0cae5ec63bc25556caa1802a8074d7be4d0cdb": true,
+    "skulidropek/oxideplugins#rust/BuildingPrivileges.cs#9d0cae5ec63bc25556caa1802a8074d7be4d0cdb": true,
+    "ZaeBallsa/oxideplugins#rust/BuildingPrivileges.cs#9d0cae5ec63bc25556caa1802a8074d7be4d0cdb": true,
+    "alexanderndev/oxideplugins#rust/ScubaSteve.cs#e22691a528a42f1bf2ac499c76969e77600a7335": true,
+    "Willdiedog/oxideplugins#rust/ScubaSteve.cs#e22691a528a42f1bf2ac499c76969e77600a7335": true,
+    "skulidropek/oxideplugins#rust/ScubaSteve.cs#e22691a528a42f1bf2ac499c76969e77600a7335": true,
+    "ZaeBallsa/oxideplugins#rust/ScubaSteve.cs#e22691a528a42f1bf2ac499c76969e77600a7335": true,
+    "alexanderndev/oxideplugins#rust legacy/StructureLimiter.cs#53cd6e620441555fc73cb0019b85c0d818819dfd": true,
+    "Willdiedog/oxideplugins#rust legacy/StructureLimiter.cs#53cd6e620441555fc73cb0019b85c0d818819dfd": true,
+    "RazoR-XXX/https-slivrust-plugin.ru-#https-slivrust-plugin.ru/Ебнутая база/BeeRust/DamageReducer.cs#cf52a2a6cae2e1e151e761345b120d5018c6af95": true,
+    "RazoR-XXX/https-slivrust-plugin.ru-#https-slivrust-plugin.ru/Ебнутая база/IndividualDC.cs#2718b47559e288ea941ad09b1c25c1ade8d2f82b": true
   },
   "repoCache": {
     "chucklenugget/imperium": {
