@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T23:58:20.605Z",
+  "generated_at": "2026-12-19T03:15:20.382Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41341,
+  "count": 41342,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,31 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "AdminMonitor",
+      "plugin_author": "grimslice",
+      "language": "C#",
+      "file": {
+        "path": "plugins/AdminMonitor/AdminMonitor.cs",
+        "html_url": "https://github.com/grimslice/rust-template/blob/9c0c90f48588f0b86bf8a4bbef676085bbe97312/plugins/AdminMonitor/AdminMonitor.cs",
+        "raw_url": "https://raw.githubusercontent.com/grimslice/rust-template/main/plugins/AdminMonitor/AdminMonitor.cs",
+        "sha": "8f82143c97bb89694db52e994362f656e2964dda"
+      },
+      "repository": {
+        "full_name": "grimslice/rust-template",
+        "name": "rust-template",
+        "html_url": "https://github.com/grimslice/rust-template",
+        "description": null,
+        "owner_login": "grimslice",
+        "owner_url": "https://github.com/grimslice",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-07-21T23:02:07Z"
+      },
+      "indexed_at": "2026-12-19T03:14:59.468Z"
     },
     {
       "plugin_name": "MineralEconomy",
