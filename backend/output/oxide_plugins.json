@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T01:52:42.814Z",
+  "generated_at": "2026-12-18T23:58:20.605Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41336,
+  "count": 41341,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,131 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "MineralEconomy",
+      "plugin_author": "grimslice",
+      "language": "C#",
+      "file": {
+        "path": "plugins/MineralEconomy/MineralEconomy.cs",
+        "html_url": "https://github.com/grimslice/rust-template/blob/9c0c90f48588f0b86bf8a4bbef676085bbe97312/plugins/MineralEconomy/MineralEconomy.cs",
+        "raw_url": "https://raw.githubusercontent.com/grimslice/rust-template/main/plugins/MineralEconomy/MineralEconomy.cs",
+        "sha": "6c70933a599145b8d35db08668f8b12bd6a10241"
+      },
+      "repository": {
+        "full_name": "grimslice/rust-template",
+        "name": "rust-template",
+        "html_url": "https://github.com/grimslice/rust-template",
+        "description": null,
+        "owner_login": "grimslice",
+        "owner_url": "https://github.com/grimslice",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-07-21T23:02:07Z"
+      },
+      "indexed_at": "2026-12-18T23:57:29.627Z"
+    },
+    {
+      "plugin_name": "CombatBlock",
+      "plugin_author": "grimslice",
+      "language": "C#",
+      "file": {
+        "path": "plugins/CombatBlock/CombatBlock.cs",
+        "html_url": "https://github.com/grimslice/rust-template/blob/9c0c90f48588f0b86bf8a4bbef676085bbe97312/plugins/CombatBlock/CombatBlock.cs",
+        "raw_url": "https://raw.githubusercontent.com/grimslice/rust-template/main/plugins/CombatBlock/CombatBlock.cs",
+        "sha": "cf362a52393b4979d7a68bcc10771d9ef1bd624b"
+      },
+      "repository": {
+        "full_name": "grimslice/rust-template",
+        "name": "rust-template",
+        "html_url": "https://github.com/grimslice/rust-template",
+        "description": null,
+        "owner_login": "grimslice",
+        "owner_url": "https://github.com/grimslice",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-07-21T23:02:07Z"
+      },
+      "indexed_at": "2026-12-18T23:57:29.041Z"
+    },
+    {
+      "plugin_name": "RaidBlock",
+      "plugin_author": "grimslice",
+      "language": "C#",
+      "file": {
+        "path": "plugins/RaidBlock/RaidBlock.cs",
+        "html_url": "https://github.com/grimslice/rust-template/blob/9c0c90f48588f0b86bf8a4bbef676085bbe97312/plugins/RaidBlock/RaidBlock.cs",
+        "raw_url": "https://raw.githubusercontent.com/grimslice/rust-template/main/plugins/RaidBlock/RaidBlock.cs",
+        "sha": "859bc989b0a3663253a2ace87bc83c3c4641c22f"
+      },
+      "repository": {
+        "full_name": "grimslice/rust-template",
+        "name": "rust-template",
+        "html_url": "https://github.com/grimslice/rust-template",
+        "description": null,
+        "owner_login": "grimslice",
+        "owner_url": "https://github.com/grimslice",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-07-21T23:02:07Z"
+      },
+      "indexed_at": "2026-12-18T23:57:28.367Z"
+    },
+    {
+      "plugin_name": "Prod",
+      "plugin_author": "Rahulsinghz",
+      "language": "C#",
+      "file": {
+        "path": "CSharp/Prod.cs",
+        "html_url": "https://github.com/Rahulsinghz/Oxide2Plugins/blob/48059b5b509bd0baccef00f9b15f6440189c3d3e/CSharp/Prod.cs",
+        "raw_url": "https://raw.githubusercontent.com/Rahulsinghz/Oxide2Plugins/master/CSharp/Prod.cs",
+        "sha": "c4a06205bbe9e25553f613abaff274320c659fa8"
+      },
+      "repository": {
+        "full_name": "Rahulsinghz/Oxide2Plugins",
+        "name": "Oxide2Plugins",
+        "html_url": "https://github.com/Rahulsinghz/Oxide2Plugins",
+        "description": "Oxide 2 Plugins",
+        "owner_login": "Rahulsinghz",
+        "owner_url": "https://github.com/Rahulsinghz",
+        "default_branch": "master",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2019-04-29T16:30:38Z"
+      },
+      "indexed_at": "2026-12-18T23:57:26.284Z"
+    },
+    {
+      "plugin_name": "Spawns",
+      "plugin_author": "Rahulsinghz",
+      "language": "C#",
+      "file": {
+        "path": "CSharp/Spawns.cs",
+        "html_url": "https://github.com/Rahulsinghz/Oxide2Plugins/blob/48059b5b509bd0baccef00f9b15f6440189c3d3e/CSharp/Spawns.cs",
+        "raw_url": "https://raw.githubusercontent.com/Rahulsinghz/Oxide2Plugins/master/CSharp/Spawns.cs",
+        "sha": "1263879af1ee5d378e4e3fbe140309b96e1c64ce"
+      },
+      "repository": {
+        "full_name": "Rahulsinghz/Oxide2Plugins",
+        "name": "Oxide2Plugins",
+        "html_url": "https://github.com/Rahulsinghz/Oxide2Plugins",
+        "description": "Oxide 2 Plugins",
+        "owner_login": "Rahulsinghz",
+        "owner_url": "https://github.com/Rahulsinghz",
+        "default_branch": "master",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2019-04-29T16:30:38Z"
+      },
+      "indexed_at": "2026-12-18T23:57:25.825Z"
     },
     {
       "plugin_name": "TakaroConnector",
