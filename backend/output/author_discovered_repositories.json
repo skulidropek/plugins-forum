@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T21:04:23.658Z",
+  "generated_at": "2026-12-20T04:34:47.584Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1546,
+  "count": 1547,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -1009,6 +1009,7 @@
     "bubbafett5611/Backpacks",
     "bugrakaann/MurderGameMode",
     "bugrakaann/TeamIdentifier",
+    "byadrien0/WeeAds",
     "byome/ByomeConnect",
     "byome/Oxide",
     "byome/oxide-configuration",
