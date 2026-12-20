@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T22:34:13.146Z",
+  "generated_at": "2026-12-20T01:21:11.889Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41352,
+  "count": 41355,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,81 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "VpnBlockLite",
+      "plugin_author": "grimslice",
+      "language": "C#",
+      "file": {
+        "path": "plugins/VPNBlockLite/VPNBlockLite.cs",
+        "html_url": "https://github.com/grimslice/rust-template/blob/9c0c90f48588f0b86bf8a4bbef676085bbe97312/plugins/VPNBlockLite/VPNBlockLite.cs",
+        "raw_url": "https://raw.githubusercontent.com/grimslice/rust-template/main/plugins/VPNBlockLite/VPNBlockLite.cs",
+        "sha": "993608ce2bc150d3f7018447df24453e4f40b6c2"
+      },
+      "repository": {
+        "full_name": "grimslice/rust-template",
+        "name": "rust-template",
+        "html_url": "https://github.com/grimslice/rust-template",
+        "description": null,
+        "owner_login": "grimslice",
+        "owner_url": "https://github.com/grimslice",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-07-21T23:02:07Z"
+      },
+      "indexed_at": "2026-12-20T01:21:09.925Z"
+    },
+    {
+      "plugin_name": "InstantFurnace",
+      "plugin_author": "grimslice",
+      "language": "C#",
+      "file": {
+        "path": "plugins/InstantFurnace/InstantFurnace.cs",
+        "html_url": "https://github.com/grimslice/rust-template/blob/9c0c90f48588f0b86bf8a4bbef676085bbe97312/plugins/InstantFurnace/InstantFurnace.cs",
+        "raw_url": "https://raw.githubusercontent.com/grimslice/rust-template/main/plugins/InstantFurnace/InstantFurnace.cs",
+        "sha": "4cacdb6f256465b386a5b04adb308082e0c14ec5"
+      },
+      "repository": {
+        "full_name": "grimslice/rust-template",
+        "name": "rust-template",
+        "html_url": "https://github.com/grimslice/rust-template",
+        "description": null,
+        "owner_login": "grimslice",
+        "owner_url": "https://github.com/grimslice",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-07-21T23:02:07Z"
+      },
+      "indexed_at": "2026-12-20T01:21:06.548Z"
+    },
+    {
+      "plugin_name": "NoDeathItems",
+      "plugin_author": "grimslice",
+      "language": "C#",
+      "file": {
+        "path": "plugins/NoDeathItems/NoDeathItems.cs",
+        "html_url": "https://github.com/grimslice/rust-template/blob/9c0c90f48588f0b86bf8a4bbef676085bbe97312/plugins/NoDeathItems/NoDeathItems.cs",
+        "raw_url": "https://raw.githubusercontent.com/grimslice/rust-template/main/plugins/NoDeathItems/NoDeathItems.cs",
+        "sha": "2e9359e9719ca3781acddca2b86c7a3d9d6acca6"
+      },
+      "repository": {
+        "full_name": "grimslice/rust-template",
+        "name": "rust-template",
+        "html_url": "https://github.com/grimslice/rust-template",
+        "description": null,
+        "owner_login": "grimslice",
+        "owner_url": "https://github.com/grimslice",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-07-21T23:02:07Z"
+      },
+      "indexed_at": "2026-12-20T01:21:02.532Z"
     },
     {
       "plugin_name": "SafeKit",
