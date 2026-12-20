@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T04:34:47.584Z",
+  "generated_at": "2026-12-20T11:51:43.763Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1547,
+  "count": 1548,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -235,6 +235,7 @@
     "LauraRozier/VerificationGatekeeper",
     "LauraRozier/uMod-Project-Template",
     "LeagueRaINi/OxidePlugins",
+    "LehaSex/Carbon",
     "Limmek/MStats-for-rust",
     "Limmek/MySql-Chat-Log-for-Rust",
     "Limmek/ZLevelsRemastered-MySQL",

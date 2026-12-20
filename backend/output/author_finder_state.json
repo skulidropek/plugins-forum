@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T04:34:47.583Z",
+  "last_updated": "2026-12-20T11:51:43.762Z",
   "current_author_index": 0,
   "processed_authors": {
     "djimbou92": {
@@ -2740,6 +2740,11 @@
       "last_processed": "2026-12-20T04:15:14.672Z",
       "repositories_found": 1,
       "success": true
+    },
+    "LehaSex": {
+      "last_processed": "2026-12-20T11:51:41.756Z",
+      "repositories_found": 1,
+      "success": true
     }
   },
   "discovered_repositories": [
@@ -4289,6 +4294,7 @@
     "gjdunga/ModernNoCupboardDecay-pub",
     "gjdunga/NitroBoostLinker-pub",
     "gjdunga/PVEDamageGuard-pub",
-    "byadrien0/WeeAds"
+    "byadrien0/WeeAds",
+    "LehaSex/Carbon"
   ]
 }
