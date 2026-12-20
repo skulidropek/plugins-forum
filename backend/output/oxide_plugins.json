@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T06:51:38.315Z",
+  "generated_at": "2026-12-20T21:01:30.810Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41356,
+  "count": 41363,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,181 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "AutoAnnouncements",
+      "plugin_author": "djacidfx",
+      "language": "C#",
+      "file": {
+        "path": "Plugin_Academy/downloads/lessons/L033/AutoAnnouncements.cs",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer/blob/5b2a26f4e7663d4af72a40f9b641a31bb0bf598f/Plugin_Academy/downloads/lessons/L033/AutoAnnouncements.cs",
+        "raw_url": "https://raw.githubusercontent.com/djacidfx/Rust-Server-Installer/main/Plugin_Academy/downloads/lessons/L033/AutoAnnouncements.cs",
+        "sha": "d2b6af70a29fe04db555021b7a363836109ad26a"
+      },
+      "repository": {
+        "full_name": "djacidfx/Rust-Server-Installer",
+        "name": "Rust-Server-Installer",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer",
+        "description": "Guided installer and server manager for Rust Dedicated Server on Windows 11 and Ubuntu 24.04. Free and open source. 2.0.0-rc.1 release candidate.",
+        "owner_login": "djacidfx",
+        "owner_url": "https://github.com/djacidfx",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 18,
+        "created_at": "2023-12-05T22:27:20Z"
+      },
+      "indexed_at": "2026-12-20T21:01:25.244Z"
+    },
+    {
+      "plugin_name": "PermissionsTemplate",
+      "plugin_author": "djacidfx",
+      "language": "C#",
+      "file": {
+        "path": "academy/templates/PermissionsTemplate.cs",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer/blob/5b2a26f4e7663d4af72a40f9b641a31bb0bf598f/academy/templates/PermissionsTemplate.cs",
+        "raw_url": "https://raw.githubusercontent.com/djacidfx/Rust-Server-Installer/main/academy/templates/PermissionsTemplate.cs",
+        "sha": "99635841938a4f92f28ca6b81bb235502b689bcd"
+      },
+      "repository": {
+        "full_name": "djacidfx/Rust-Server-Installer",
+        "name": "Rust-Server-Installer",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer",
+        "description": "Guided installer and server manager for Rust Dedicated Server on Windows 11 and Ubuntu 24.04. Free and open source. 2.0.0-rc.1 release candidate.",
+        "owner_login": "djacidfx",
+        "owner_url": "https://github.com/djacidfx",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 18,
+        "created_at": "2023-12-05T22:27:20Z"
+      },
+      "indexed_at": "2026-12-20T21:01:22.432Z"
+    },
+    {
+      "plugin_name": "RoslynCompiler",
+      "plugin_author": "birthdates",
+      "language": "C#",
+      "file": {
+        "path": "src/Xenon.Runtime/Plugins/RoslynCompiler.cs",
+        "html_url": "https://github.com/birthdates/Xenon/blob/2cd0e6ceee5b3bc9d099ea3587c6d707b30cc7f4/src/Xenon.Runtime/Plugins/RoslynCompiler.cs",
+        "raw_url": "https://raw.githubusercontent.com/birthdates/Xenon/master/src/Xenon.Runtime/Plugins/RoslynCompiler.cs",
+        "sha": "b63c68e0e401a33ed68ad12cae11c5bcb3e6b3c2"
+      },
+      "repository": {
+        "full_name": "birthdates/Xenon",
+        "name": "Xenon",
+        "html_url": "https://github.com/birthdates/Xenon",
+        "description": "Fast, Oxide-compatible .NET 10 / Mono modding runtime & Mono.Cecil IL patcher for Rust Game Server with pattern-matched hooks, live profiler, Roslyn hot-loading, and a Tauri v2 GUI for patching.",
+        "owner_login": "birthdates",
+        "owner_url": "https://github.com/birthdates",
+        "default_branch": "master",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-12-19T08:31:48Z"
+      },
+      "indexed_at": "2026-12-20T21:00:49.276Z"
+    },
+    {
+      "plugin_name": "RustExtensionMethods",
+      "plugin_author": "OxideMod",
+      "language": "C#",
+      "file": {
+        "path": "src/RustExtensionMethods.cs",
+        "html_url": "https://github.com/OxideMod/Oxide.Rust/blob/f129783171649ca78b8cea1938e43cecf1b6c6ff/src/RustExtensionMethods.cs",
+        "raw_url": "https://raw.githubusercontent.com/OxideMod/Oxide.Rust/develop/src/RustExtensionMethods.cs",
+        "sha": "1bf30f361b8c5b50a5ca12680ab60cecda2f6e6f"
+      },
+      "repository": {
+        "full_name": "OxideMod/Oxide.Rust",
+        "name": "Oxide.Rust",
+        "html_url": "https://github.com/OxideMod/Oxide.Rust",
+        "description": "Rust game extension for the Oxide modding framework",
+        "owner_login": "OxideMod",
+        "owner_url": "https://github.com/OxideMod",
+        "default_branch": "develop",
+        "stargazers_count": 358,
+        "forks_count": 168,
+        "open_issues_count": 5,
+        "created_at": "2017-06-17T04:04:41Z"
+      },
+      "indexed_at": "2026-12-20T21:00:11.263Z"
+    },
+    {
+      "plugin_name": "WipeReset",
+      "plugin_author": "djacidfx",
+      "language": "C#",
+      "file": {
+        "path": "Plugin_Academy/downloads/lessons/L104/WipeReset.cs",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer/blob/5b2a26f4e7663d4af72a40f9b641a31bb0bf598f/Plugin_Academy/downloads/lessons/L104/WipeReset.cs",
+        "raw_url": "https://raw.githubusercontent.com/djacidfx/Rust-Server-Installer/main/Plugin_Academy/downloads/lessons/L104/WipeReset.cs",
+        "sha": "d153063a88394d86ae4ad808f2fc9b6a165a45fa"
+      },
+      "repository": {
+        "full_name": "djacidfx/Rust-Server-Installer",
+        "name": "Rust-Server-Installer",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer",
+        "description": "Guided installer and server manager for Rust Dedicated Server on Windows 11 and Ubuntu 24.04. Free and open source. 2.0.0-rc.1 release candidate.",
+        "owner_login": "djacidfx",
+        "owner_url": "https://github.com/djacidfx",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 18,
+        "created_at": "2023-12-05T22:27:20Z"
+      },
+      "indexed_at": "2026-12-20T21:00:03.192Z"
+    },
+    {
+      "plugin_name": "FirstPanel",
+      "plugin_author": "djacidfx",
+      "language": "C#",
+      "file": {
+        "path": "Plugin_Academy/downloads/lessons/L074/FirstPanel.cs",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer/blob/5b2a26f4e7663d4af72a40f9b641a31bb0bf598f/Plugin_Academy/downloads/lessons/L074/FirstPanel.cs",
+        "raw_url": "https://raw.githubusercontent.com/djacidfx/Rust-Server-Installer/main/Plugin_Academy/downloads/lessons/L074/FirstPanel.cs",
+        "sha": "90eee1807d44595bdb15918809e89b17d5b69352"
+      },
+      "repository": {
+        "full_name": "djacidfx/Rust-Server-Installer",
+        "name": "Rust-Server-Installer",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer",
+        "description": "Guided installer and server manager for Rust Dedicated Server on Windows 11 and Ubuntu 24.04. Free and open source. 2.0.0-rc.1 release candidate.",
+        "owner_login": "djacidfx",
+        "owner_url": "https://github.com/djacidfx",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 18,
+        "created_at": "2023-12-05T22:27:20Z"
+      },
+      "indexed_at": "2026-12-20T20:59:59.140Z"
+    },
+    {
+      "plugin_name": "LogicTour",
+      "plugin_author": "djacidfx",
+      "language": "C#",
+      "file": {
+        "path": "Plugin_Academy/downloads/lessons/L011/LogicTour.cs",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer/blob/5b2a26f4e7663d4af72a40f9b641a31bb0bf598f/Plugin_Academy/downloads/lessons/L011/LogicTour.cs",
+        "raw_url": "https://raw.githubusercontent.com/djacidfx/Rust-Server-Installer/main/Plugin_Academy/downloads/lessons/L011/LogicTour.cs",
+        "sha": "8eb13a56080002464440866575498a04a8cba063"
+      },
+      "repository": {
+        "full_name": "djacidfx/Rust-Server-Installer",
+        "name": "Rust-Server-Installer",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer",
+        "description": "Guided installer and server manager for Rust Dedicated Server on Windows 11 and Ubuntu 24.04. Free and open source. 2.0.0-rc.1 release candidate.",
+        "owner_login": "djacidfx",
+        "owner_url": "https://github.com/djacidfx",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 18,
+        "created_at": "2023-12-05T22:27:20Z"
+      },
+      "indexed_at": "2026-12-20T20:59:58.120Z"
     },
     {
       "plugin_name": "OxidePlugins",
