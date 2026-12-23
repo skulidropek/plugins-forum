@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T23:06:53.140Z",
+  "generated_at": "2026-12-23T05:23:05.201Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1548,
+  "count": 1549,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -1394,6 +1394,7 @@
     "publicrust/rust-template-266",
     "publicrust/umod-pluigns-dataset",
     "puttydotexe/Carbon.Common",
+    "r3qz0r/rust-vanillaplus-kit",
     "razorfish-sl/PlayerAdministration-1",
     "read-0nly/Oxide.Rust",
     "read-0nly/Rust-coop-survival",
