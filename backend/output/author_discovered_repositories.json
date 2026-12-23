@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T05:23:05.201Z",
+  "generated_at": "2026-12-23T13:43:48.860Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1549,
+  "count": 1550,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -82,6 +82,7 @@
     "DevGonzi/uMod-InfoPanel",
     "DevGonzi/uMod-Quests",
     "DevGonzi/uMod-TeamPing",
+    "Dids/seedery.io-mapgen",
     "DocValerian/rust-plugins",
     "Dpendable/Oxide",
     "EHCanadian/Oxide_Rust_Decompiled",
