@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T03:12:52.669Z",
+  "generated_at": "2026-12-23T09:48:22.581Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41387,
+  "count": 41390,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,81 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "TinkerTool",
+      "plugin_author": "scriptcoded",
+      "language": "C#",
+      "file": {
+        "path": "src/TinkerTool.cs",
+        "html_url": "https://github.com/scriptcoded/rust-tinker-tool/blob/b63f0e37754e35869b3348909e24e2648dd5889d/src/TinkerTool.cs",
+        "raw_url": "https://raw.githubusercontent.com/scriptcoded/rust-tinker-tool/main/src/TinkerTool.cs",
+        "sha": "78a4cf84a1d45d186b93cd553912c4546a13b524"
+      },
+      "repository": {
+        "full_name": "scriptcoded/rust-tinker-tool",
+        "name": "rust-tinker-tool",
+        "html_url": "https://github.com/scriptcoded/rust-tinker-tool",
+        "description": "A small in-world gizmo for moving things around",
+        "owner_login": "scriptcoded",
+        "owner_url": "https://github.com/scriptcoded",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-12-21T23:14:55Z"
+      },
+      "indexed_at": "2026-12-23T09:48:08.766Z"
+    },
+    {
+      "plugin_name": "NewsBroadcaster",
+      "plugin_author": "Mr-Dead2",
+      "language": "C#",
+      "file": {
+        "path": "NewsBroadcaster.cs",
+        "html_url": "https://github.com/Mr-Dead2/newsbroadcaster/blob/eae7f0a5ca05cd91450212276ceba7a286d72109/NewsBroadcaster.cs",
+        "raw_url": "https://raw.githubusercontent.com/Mr-Dead2/newsbroadcaster/main/NewsBroadcaster.cs",
+        "sha": "97cc647045ddd07bece3a927cac05e697672c800"
+      },
+      "repository": {
+        "full_name": "Mr-Dead2/newsbroadcaster",
+        "name": "newsbroadcaster",
+        "html_url": "https://github.com/Mr-Dead2/newsbroadcaster",
+        "description": null,
+        "owner_login": "Mr-Dead2",
+        "owner_url": "https://github.com/Mr-Dead2",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2025-08-25T14:22:29Z"
+      },
+      "indexed_at": "2026-12-23T09:47:26.164Z"
+    },
+    {
+      "plugin_name": "TakaroConnector",
+      "plugin_author": "gettakaro",
+      "language": "C#",
+      "file": {
+        "path": "games/rust/mod/TakaroConnector.cs",
+        "html_url": "https://github.com/gettakaro/connectors/blob/84428980610ef61c55f4468c6123c419a6de243d/games/rust/mod/TakaroConnector.cs",
+        "raw_url": "https://raw.githubusercontent.com/gettakaro/connectors/main/games/rust/mod/TakaroConnector.cs",
+        "sha": "0df63ca87e5b797db2bff28b967d2d759a46777a"
+      },
+      "repository": {
+        "full_name": "gettakaro/connectors",
+        "name": "connectors",
+        "html_url": "https://github.com/gettakaro/connectors",
+        "description": "Official Takaro game connectors",
+        "owner_login": "gettakaro",
+        "owner_url": "https://github.com/gettakaro",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2026-04-12T06:48:42Z"
+      },
+      "indexed_at": "2026-12-23T09:46:12.443Z"
     },
     {
       "plugin_name": "ModernNoCupboardDecay",
