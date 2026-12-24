@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T09:48:22.581Z",
+  "generated_at": "2026-12-24T16:49:10.677Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41390,
+  "count": 41395,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,131 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "EditorCheck",
+      "plugin_author": "djacidfx",
+      "language": "C#",
+      "file": {
+        "path": "Plugin_Academy/downloads/lessons/L022/EditorCheck.cs",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer/blob/5b2a26f4e7663d4af72a40f9b641a31bb0bf598f/Plugin_Academy/downloads/lessons/L022/EditorCheck.cs",
+        "raw_url": "https://raw.githubusercontent.com/djacidfx/Rust-Server-Installer/main/Plugin_Academy/downloads/lessons/L022/EditorCheck.cs",
+        "sha": "a03ee7fcb22b727db676bf12442de9f7ebda66dd"
+      },
+      "repository": {
+        "full_name": "djacidfx/Rust-Server-Installer",
+        "name": "Rust-Server-Installer",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer",
+        "description": "Guided installer and server manager for Rust Dedicated Server on Windows 11 and Ubuntu 24.04. Free and open source. 2.0.0-rc.1 release candidate.",
+        "owner_login": "djacidfx",
+        "owner_url": "https://github.com/djacidfx",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 18,
+        "created_at": "2023-12-05T22:27:20Z"
+      },
+      "indexed_at": "2026-12-24T16:49:09.152Z"
+    },
+    {
+      "plugin_name": "FreeBoatFuel",
+      "plugin_author": "count0nz",
+      "language": "C#",
+      "file": {
+        "path": "plugins/FreeBoatFuel.cs",
+        "html_url": "https://github.com/count0nz/Rust-server/blob/774a9e96a04d8c2f3dcec2a17de9a8b04bdfd131/plugins/FreeBoatFuel.cs",
+        "raw_url": "https://raw.githubusercontent.com/count0nz/Rust-server/main/plugins/FreeBoatFuel.cs",
+        "sha": "26f63362918e0649b272d3c07756de3cae04b63c"
+      },
+      "repository": {
+        "full_name": "count0nz/Rust-server",
+        "name": "Rust-server",
+        "html_url": "https://github.com/count0nz/Rust-server",
+        "description": null,
+        "owner_login": "count0nz",
+        "owner_url": "https://github.com/count0nz",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-12-20T05:50:06Z"
+      },
+      "indexed_at": "2026-12-24T16:49:04.800Z"
+    },
+    {
+      "plugin_name": "DiscordSignLogger",
+      "plugin_author": "dassjosh",
+      "language": "C#",
+      "file": {
+        "path": "src/Rust.DiscordSignLogger/Rust.DiscordSignLogger/Plugins/DiscordSignLogger.cs",
+        "html_url": "https://github.com/dassjosh/Rust.DiscordSignLogger/blob/0d4dec32ec527b2d32ec56553e8c8f6a43bb27cf/src/Rust.DiscordSignLogger/Rust.DiscordSignLogger/Plugins/DiscordSignLogger.cs",
+        "raw_url": "https://raw.githubusercontent.com/dassjosh/Rust.DiscordSignLogger/main/src/Rust.DiscordSignLogger/Rust.DiscordSignLogger/Plugins/DiscordSignLogger.cs",
+        "sha": "979e1d371440e142b56721c117cfd4248fc64b51"
+      },
+      "repository": {
+        "full_name": "dassjosh/Rust.DiscordSignLogger",
+        "name": "Rust.DiscordSignLogger",
+        "html_url": "https://github.com/dassjosh/Rust.DiscordSignLogger",
+        "description": null,
+        "owner_login": "dassjosh",
+        "owner_url": "https://github.com/dassjosh",
+        "default_branch": "main",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "open_issues_count": 2,
+        "created_at": "2022-02-02T17:18:42Z"
+      },
+      "indexed_at": "2026-12-24T16:46:19.898Z"
+    },
+    {
+      "plugin_name": "CSharpPluginLoader",
+      "plugin_author": "CarbonCommunity",
+      "language": "C#",
+      "file": {
+        "path": "src/Carbon.Components/Carbon.Oxide/src/Oxide/Core/CSharpPluginLoader.cs",
+        "html_url": "https://github.com/CarbonCommunity/Carbon/blob/448aad71e219d330345c829ec243cb39141eda5c/src/Carbon.Components/Carbon.Oxide/src/Oxide/Core/CSharpPluginLoader.cs",
+        "raw_url": "https://raw.githubusercontent.com/CarbonCommunity/Carbon/develop/src/Carbon.Components/Carbon.Oxide/src/Oxide/Core/CSharpPluginLoader.cs",
+        "sha": "f8e0b3b5f6f5dce59d3eca669c4149bf80d1628a"
+      },
+      "repository": {
+        "full_name": "CarbonCommunity/Carbon",
+        "name": "Carbon",
+        "html_url": "https://github.com/CarbonCommunity/Carbon",
+        "description": "Carbon is a self-updating, lightweight, intelligent mod loader for Rust utilizing the latest C# and Harmony for the best performance and stability possible, fully compatible with Oxide.",
+        "owner_login": "CarbonCommunity",
+        "owner_url": "https://github.com/CarbonCommunity",
+        "default_branch": "develop",
+        "stargazers_count": 77,
+        "forks_count": 21,
+        "open_issues_count": 0,
+        "created_at": "2022-08-27T03:44:48Z"
+      },
+      "indexed_at": "2026-12-24T16:46:00.335Z"
+    },
+    {
+      "plugin_name": "CSharpPlugin",
+      "plugin_author": "CarbonCommunity",
+      "language": "C#",
+      "file": {
+        "path": "src/Carbon.Components/Carbon.Oxide/src/Oxide/Core/CSharpPlugin.cs",
+        "html_url": "https://github.com/CarbonCommunity/Carbon/blob/448aad71e219d330345c829ec243cb39141eda5c/src/Carbon.Components/Carbon.Oxide/src/Oxide/Core/CSharpPlugin.cs",
+        "raw_url": "https://raw.githubusercontent.com/CarbonCommunity/Carbon/develop/src/Carbon.Components/Carbon.Oxide/src/Oxide/Core/CSharpPlugin.cs",
+        "sha": "5f73b3d5cd8ec3102305dfc35baaefd93339452d"
+      },
+      "repository": {
+        "full_name": "CarbonCommunity/Carbon",
+        "name": "Carbon",
+        "html_url": "https://github.com/CarbonCommunity/Carbon",
+        "description": "Carbon is a self-updating, lightweight, intelligent mod loader for Rust utilizing the latest C# and Harmony for the best performance and stability possible, fully compatible with Oxide.",
+        "owner_login": "CarbonCommunity",
+        "owner_url": "https://github.com/CarbonCommunity",
+        "default_branch": "develop",
+        "stargazers_count": 77,
+        "forks_count": 21,
+        "open_issues_count": 0,
+        "created_at": "2022-08-27T03:44:48Z"
+      },
+      "indexed_at": "2026-12-24T16:45:47.854Z"
     },
     {
       "plugin_name": "TinkerTool",
