@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T05:30:27.872Z",
+  "generated_at": "2026-12-25T13:40:46.533Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1550,
+  "count": 1551,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -1040,6 +1040,7 @@
     "connorrichlen/SkipNightUI",
     "cornholio21/ScrapMultiplier",
     "cornholio21/chairtrap",
+    "count0nz/Rust-server",
     "dactDMA/RustDataExporter",
     "dactDMA/rust-prefabs",
     "dakkinbyte/ClanTeam",
