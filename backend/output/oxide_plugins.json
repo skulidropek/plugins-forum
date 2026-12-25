@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T16:49:10.677Z",
+  "generated_at": "2026-12-25T02:06:44.267Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41395,
+  "count": 41397,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,56 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "Rust",
+      "plugin_author": "CarbonCommunity",
+      "language": "C#",
+      "file": {
+        "path": "src/Carbon.Components/Carbon.Oxide/src/Oxide/Libraries/Rust.cs",
+        "html_url": "https://github.com/CarbonCommunity/Carbon/blob/7e90f42c65418c8956855cd86531a47d62d20f5b/src/Carbon.Components/Carbon.Oxide/src/Oxide/Libraries/Rust.cs",
+        "raw_url": "https://raw.githubusercontent.com/CarbonCommunity/Carbon/develop/src/Carbon.Components/Carbon.Oxide/src/Oxide/Libraries/Rust.cs",
+        "sha": "d7e28a7e3e692d907c7ef4a83386afbedbc6625d"
+      },
+      "repository": {
+        "full_name": "CarbonCommunity/Carbon",
+        "name": "Carbon",
+        "html_url": "https://github.com/CarbonCommunity/Carbon",
+        "description": "Carbon is a self-updating, lightweight, intelligent mod loader for Rust utilizing the latest C# and Harmony for the best performance and stability possible, fully compatible with Oxide.",
+        "owner_login": "CarbonCommunity",
+        "owner_url": "https://github.com/CarbonCommunity",
+        "default_branch": "develop",
+        "stargazers_count": 77,
+        "forks_count": 21,
+        "open_issues_count": 0,
+        "created_at": "2022-08-27T03:44:48Z"
+      },
+      "indexed_at": "2026-12-25T02:05:52.927Z"
+    },
+    {
+      "plugin_name": "ReferenceCheck",
+      "plugin_author": "djacidfx",
+      "language": "C#",
+      "file": {
+        "path": "Plugin_Academy/downloads/lessons/L023/ReferenceCheck.cs",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer/blob/5b2a26f4e7663d4af72a40f9b641a31bb0bf598f/Plugin_Academy/downloads/lessons/L023/ReferenceCheck.cs",
+        "raw_url": "https://raw.githubusercontent.com/djacidfx/Rust-Server-Installer/main/Plugin_Academy/downloads/lessons/L023/ReferenceCheck.cs",
+        "sha": "cba7bed980aa5a54281b781fb5fe218f89c20921"
+      },
+      "repository": {
+        "full_name": "djacidfx/Rust-Server-Installer",
+        "name": "Rust-Server-Installer",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer",
+        "description": "Guided installer and server manager for Rust Dedicated Server on Windows 11 and Ubuntu 24.04. Free and open source. 2.0.0-rc.1 release candidate.",
+        "owner_login": "djacidfx",
+        "owner_url": "https://github.com/djacidfx",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 18,
+        "created_at": "2023-12-05T22:27:20Z"
+      },
+      "indexed_at": "2026-12-25T02:05:25.109Z"
     },
     {
       "plugin_name": "EditorCheck",
