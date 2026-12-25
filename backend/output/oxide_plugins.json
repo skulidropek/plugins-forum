@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T02:06:44.267Z",
+  "generated_at": "2026-12-25T21:30:12.842Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41397,
+  "count": 41402,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,131 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "AssemblyResolver",
+      "plugin_author": "OxideMod",
+      "language": "C#",
+      "file": {
+        "path": "src/AssemblyResolver.cs",
+        "html_url": "https://github.com/OxideMod/Oxide.CSharp/blob/840099abbd0a316c18546ee827cf9bca5fec11cb/src/AssemblyResolver.cs",
+        "raw_url": "https://raw.githubusercontent.com/OxideMod/Oxide.CSharp/develop/src/AssemblyResolver.cs",
+        "sha": "a1037e948cd3f5793cadc16b62f1025d8d7f88a8"
+      },
+      "repository": {
+        "full_name": "OxideMod/Oxide.CSharp",
+        "name": "Oxide.CSharp",
+        "html_url": "https://github.com/OxideMod/Oxide.CSharp",
+        "description": "C#/CSharp (.cs) plugin support for the Oxide modding framework",
+        "owner_login": "OxideMod",
+        "owner_url": "https://github.com/OxideMod",
+        "default_branch": "develop",
+        "stargazers_count": 6,
+        "forks_count": 16,
+        "open_issues_count": 0,
+        "created_at": "2020-01-23T02:45:29Z"
+      },
+      "indexed_at": "2026-12-25T21:30:08.743Z"
+    },
+    {
+      "plugin_name": "LastCircleAccess",
+      "plugin_author": "yuval3005",
+      "language": "C#",
+      "file": {
+        "path": "RoundPreviewServer/carbon/plugins/LastCircleAccess.cs",
+        "html_url": "https://github.com/yuval3005/last-circle-map/blob/4adf77495f919128ff53405dbe39eee784da1373/RoundPreviewServer/carbon/plugins/LastCircleAccess.cs",
+        "raw_url": "https://raw.githubusercontent.com/yuval3005/last-circle-map/main/RoundPreviewServer/carbon/plugins/LastCircleAccess.cs",
+        "sha": "e2be73c437cd32f97baeb2c9299a437c4a03c436"
+      },
+      "repository": {
+        "full_name": "yuval3005/last-circle-map",
+        "name": "last-circle-map",
+        "html_url": "https://github.com/yuval3005/last-circle-map",
+        "description": "Last Circle: Rust/Carbon survival battle-royale gamemode with an expanding PvP zone, main-TC elimination, custom Warzone V3 maps, full source and Windows setup.",
+        "owner_login": "yuval3005",
+        "owner_url": "https://github.com/yuval3005",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "created_at": "2026-12-19T19:13:37Z"
+      },
+      "indexed_at": "2026-12-25T21:30:01.048Z"
+    },
+    {
+      "plugin_name": "JoinGreeter",
+      "plugin_author": "djacidfx",
+      "language": "C#",
+      "file": {
+        "path": "Plugin_Academy/downloads/lessons/L108/JoinGreeter.cs",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer/blob/5b2a26f4e7663d4af72a40f9b641a31bb0bf598f/Plugin_Academy/downloads/lessons/L108/JoinGreeter.cs",
+        "raw_url": "https://raw.githubusercontent.com/djacidfx/Rust-Server-Installer/main/Plugin_Academy/downloads/lessons/L108/JoinGreeter.cs",
+        "sha": "bf6304deff414b103430e6a5ffda33d0b82c69d3"
+      },
+      "repository": {
+        "full_name": "djacidfx/Rust-Server-Installer",
+        "name": "Rust-Server-Installer",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer",
+        "description": "Guided installer and server manager for Rust Dedicated Server on Windows 11 and Ubuntu 24.04. Free and open source. 2.0.0-rc.1 release candidate.",
+        "owner_login": "djacidfx",
+        "owner_url": "https://github.com/djacidfx",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 18,
+        "created_at": "2023-12-05T22:27:20Z"
+      },
+      "indexed_at": "2026-12-25T21:29:52.934Z"
+    },
+    {
+      "plugin_name": "ItemWatch",
+      "plugin_author": "djacidfx",
+      "language": "C#",
+      "file": {
+        "path": "Plugin_Academy/downloads/lessons/L041/ItemWatch.cs",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer/blob/5b2a26f4e7663d4af72a40f9b641a31bb0bf598f/Plugin_Academy/downloads/lessons/L041/ItemWatch.cs",
+        "raw_url": "https://raw.githubusercontent.com/djacidfx/Rust-Server-Installer/main/Plugin_Academy/downloads/lessons/L041/ItemWatch.cs",
+        "sha": "b922aab7e3d38dbf9bc2a8b05b31c9f569320b6f"
+      },
+      "repository": {
+        "full_name": "djacidfx/Rust-Server-Installer",
+        "name": "Rust-Server-Installer",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer",
+        "description": "Guided installer and server manager for Rust Dedicated Server on Windows 11 and Ubuntu 24.04. Free and open source. 2.0.0-rc.1 release candidate.",
+        "owner_login": "djacidfx",
+        "owner_url": "https://github.com/djacidfx",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 18,
+        "created_at": "2023-12-05T22:27:20Z"
+      },
+      "indexed_at": "2026-12-25T21:29:07.168Z"
+    },
+    {
+      "plugin_name": "LeanStats",
+      "plugin_author": "djacidfx",
+      "language": "C#",
+      "file": {
+        "path": "Plugin_Academy/downloads/lessons/L094/LeanStats.cs",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer/blob/5b2a26f4e7663d4af72a40f9b641a31bb0bf598f/Plugin_Academy/downloads/lessons/L094/LeanStats.cs",
+        "raw_url": "https://raw.githubusercontent.com/djacidfx/Rust-Server-Installer/main/Plugin_Academy/downloads/lessons/L094/LeanStats.cs",
+        "sha": "e257ae2ac20aedbec77b84d9290650583502ebe8"
+      },
+      "repository": {
+        "full_name": "djacidfx/Rust-Server-Installer",
+        "name": "Rust-Server-Installer",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer",
+        "description": "Guided installer and server manager for Rust Dedicated Server on Windows 11 and Ubuntu 24.04. Free and open source. 2.0.0-rc.1 release candidate.",
+        "owner_login": "djacidfx",
+        "owner_url": "https://github.com/djacidfx",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 18,
+        "created_at": "2023-12-05T22:27:20Z"
+      },
+      "indexed_at": "2026-12-25T21:29:06.706Z"
     },
     {
       "plugin_name": "Rust",
