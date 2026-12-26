@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T23:01:11.289Z",
+  "generated_at": "2026-12-26T05:28:50.161Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1552,
+  "count": 1553,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -1098,6 +1098,7 @@
     "estxbvnnn/HardpointMode",
     "estxbvnnn/Roam-Event-Rust",
     "estxbvnnn/Rustuto",
+    "estxbvnnn/SyvarAPP",
     "estxbvnnn/TCTournaments",
     "estxbvnnn/TagsTwitchRivalsRust",
     "estxbvnnn/TournamentsDTags",
