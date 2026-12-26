@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T21:30:12.842Z",
+  "generated_at": "2026-12-26T23:08:25.089Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41402,
+  "count": 41405,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,81 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "FastCraft",
+      "plugin_author": "r3qz0r",
+      "language": "C#",
+      "file": {
+        "path": "plugins/FastCraft.cs",
+        "html_url": "https://github.com/r3qz0r/rust-vanillaplus-kit/blob/c6052cfde6c5e3aed0cd0ededb274c8986c802dc/plugins/FastCraft.cs",
+        "raw_url": "https://raw.githubusercontent.com/r3qz0r/rust-vanillaplus-kit/main/plugins/FastCraft.cs",
+        "sha": "8dc74ed443b9be798cdeb920f98bc36925e813b1"
+      },
+      "repository": {
+        "full_name": "r3qz0r/rust-vanillaplus-kit",
+        "name": "rust-vanillaplus-kit",
+        "html_url": "https://github.com/r3qz0r/rust-vanillaplus-kit",
+        "description": "Vanilla+ Oxide plugins, compatibility patches and setup guide for Rust servers",
+        "owner_login": "r3qz0r",
+        "owner_url": "https://github.com/r3qz0r",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-12-22T10:37:39Z"
+      },
+      "indexed_at": "2026-12-26T23:08:23.576Z"
+    },
+    {
+      "plugin_name": "TimersTemplate",
+      "plugin_author": "djacidfx",
+      "language": "C#",
+      "file": {
+        "path": "Plugin_Academy/downloads/templates/TimersTemplate.cs",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer/blob/5b2a26f4e7663d4af72a40f9b641a31bb0bf598f/Plugin_Academy/downloads/templates/TimersTemplate.cs",
+        "raw_url": "https://raw.githubusercontent.com/djacidfx/Rust-Server-Installer/main/Plugin_Academy/downloads/templates/TimersTemplate.cs",
+        "sha": "bef07733688ae82418459d79508a309b1d5f1b01"
+      },
+      "repository": {
+        "full_name": "djacidfx/Rust-Server-Installer",
+        "name": "Rust-Server-Installer",
+        "html_url": "https://github.com/djacidfx/Rust-Server-Installer",
+        "description": "Guided installer and server manager for Rust Dedicated Server on Windows 11 and Ubuntu 24.04. Free and open source. 2.0.0-rc.1 release candidate.",
+        "owner_login": "djacidfx",
+        "owner_url": "https://github.com/djacidfx",
+        "default_branch": "main",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 18,
+        "created_at": "2023-12-05T22:27:20Z"
+      },
+      "indexed_at": "2026-12-26T23:07:47.624Z"
+    },
+    {
+      "plugin_name": "Checks",
+      "plugin_author": "CarbonCommunity",
+      "language": "C#",
+      "file": {
+        "path": "examples/Checks.cs",
+        "html_url": "https://github.com/CarbonCommunity/Carbon.Website/blob/43817c31e2620a8bb81f52472adcd76c8886e919/examples/Checks.cs",
+        "raw_url": "https://raw.githubusercontent.com/CarbonCommunity/Carbon.Website/main/examples/Checks.cs",
+        "sha": "74c5a455fed22fd0c3a9f947a595da9f3ba83541"
+      },
+      "repository": {
+        "full_name": "CarbonCommunity/Carbon.Website",
+        "name": "Carbon.Website",
+        "html_url": "https://github.com/CarbonCommunity/Carbon.Website",
+        "description": "Carbon and development within Rust modding environment documentation.",
+        "owner_login": "CarbonCommunity",
+        "owner_url": "https://github.com/CarbonCommunity",
+        "default_branch": "main",
+        "stargazers_count": 5,
+        "forks_count": 10,
+        "open_issues_count": 1,
+        "created_at": "2025-03-29T15:10:24Z"
+      },
+      "indexed_at": "2026-12-26T23:06:44.589Z"
     },
     {
       "plugin_name": "AssemblyResolver",
