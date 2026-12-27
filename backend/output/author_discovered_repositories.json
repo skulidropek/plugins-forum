@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T21:39:58.437Z",
+  "generated_at": "2026-12-27T05:16:14.154Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1553,
+  "count": 1554,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -1554,6 +1554,7 @@
     "yacvaguer/uav-signal",
     "yuikeasa/12",
     "yukkayho/RustApp-full",
+    "yuval3005/last-circle-map",
     "zanderwar/oxide-statlogger",
     "zonely-gen-tr/ZonelyCoreRust"
   ]
