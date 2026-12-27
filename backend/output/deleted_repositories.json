@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T08:19:37.053Z",
-  "count": 160,
+  "generated_at": "2026-12-27T08:20:22.062Z",
+  "count": 161,
   "repositories": [
     "13dasd123/Rust-School-Plugins",
     "13dasd123/RustPluginsDumpWithAI",
@@ -80,6 +80,7 @@
     "estxbvnnn/TournamentsDTags",
     "estxbvnnn/estxbvnnnweb",
     "fuflik52/CloneRustApp",
+    "fuflik52/Loot",
     "fuflik52/NewApi",
     "fuflik52/TestMap",
     "fuflik52/maptest",
