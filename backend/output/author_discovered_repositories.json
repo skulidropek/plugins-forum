@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T05:26:43.714Z",
+  "generated_at": "2026-12-28T16:13:37.347Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1554,
+  "count": 1555,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -1094,6 +1094,7 @@
     "eandersson/rustarena",
     "elblayko/Rust-Era-Tech-Race",
     "electrikbox/VIPElectrik",
+    "envesko/rust-vanish",
     "erikmoch/OxidePlugins",
     "estxbvnnn/HardpointMode",
     "estxbvnnn/Roam-Event-Rust",
