@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T23:08:25.089Z",
+  "generated_at": "2026-12-28T00:36:23.346Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41405,
+  "count": 41410,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,131 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "Vanish",
+      "plugin_author": "envesko",
+      "language": "C#",
+      "file": {
+        "path": "Vanish.cs",
+        "html_url": "https://github.com/envesko/rust-vanish/blob/f36d1a6e3abb2a7e65c33003c898c666f8f0c9b9/Vanish.cs",
+        "raw_url": "https://raw.githubusercontent.com/envesko/rust-vanish/master/Vanish.cs",
+        "sha": "c8ac777bab5f60faf4f829ee0fdb1a9df9866fcc"
+      },
+      "repository": {
+        "full_name": "envesko/rust-vanish",
+        "name": "rust-vanish",
+        "html_url": "https://github.com/envesko/rust-vanish",
+        "description": "Independent patch for Vanish on Rust with Oxide. Fixes Advent Calendar rewards and hidden admin reconnects.",
+        "owner_login": "envesko",
+        "owner_url": "https://github.com/envesko",
+        "default_branch": "master",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-12-19T20:16:40Z"
+      },
+      "indexed_at": "2026-12-28T00:36:08.761Z"
+    },
+    {
+      "plugin_name": "MyMiniCopter",
+      "plugin_author": "Remod-org",
+      "language": "C#",
+      "file": {
+        "path": "MyMiniCopter.cs",
+        "html_url": "https://github.com/Remod-org/MyMiniCopter/blob/b7a904331e9832446b10bba38bea36993a157134/MyMiniCopter.cs",
+        "raw_url": "https://raw.githubusercontent.com/Remod-org/MyMiniCopter/master/MyMiniCopter.cs",
+        "sha": "36b5e2ea44d9c8ac08862e2182f724a428925f72"
+      },
+      "repository": {
+        "full_name": "Remod-org/MyMiniCopter",
+        "name": "MyMiniCopter",
+        "html_url": "https://github.com/Remod-org/MyMiniCopter",
+        "description": "Spawns a mini helicopter on command",
+        "owner_login": "Remod-org",
+        "owner_url": "https://github.com/Remod-org",
+        "default_branch": "master",
+        "stargazers_count": 2,
+        "forks_count": 2,
+        "open_issues_count": 0,
+        "created_at": "2020-01-19T14:05:39Z"
+      },
+      "indexed_at": "2026-12-28T00:35:02.939Z"
+    },
+    {
+      "plugin_name": "LastCircle",
+      "plugin_author": "yuval3005",
+      "language": "C#",
+      "file": {
+        "path": "LastCircleDev/LastCircle.cs",
+        "html_url": "https://github.com/yuval3005/last-circle-map/blob/4adf77495f919128ff53405dbe39eee784da1373/LastCircleDev/LastCircle.cs",
+        "raw_url": "https://raw.githubusercontent.com/yuval3005/last-circle-map/main/LastCircleDev/LastCircle.cs",
+        "sha": "efe5a2df8e28d27ad8b25b15d18cf478e7789fb7"
+      },
+      "repository": {
+        "full_name": "yuval3005/last-circle-map",
+        "name": "last-circle-map",
+        "html_url": "https://github.com/yuval3005/last-circle-map",
+        "description": "Last Circle: Rust/Carbon survival battle-royale gamemode with an expanding PvP zone, main-TC elimination, custom Warzone V3 maps, full source and Windows setup.",
+        "owner_login": "yuval3005",
+        "owner_url": "https://github.com/yuval3005",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 1,
+        "open_issues_count": 0,
+        "created_at": "2026-12-19T19:13:37Z"
+      },
+      "indexed_at": "2026-12-28T00:34:20.032Z"
+    },
+    {
+      "plugin_name": "ItemRetriever",
+      "plugin_author": "WheteThunger",
+      "language": "C#",
+      "file": {
+        "path": "ItemRetriever.cs",
+        "html_url": "https://github.com/WheteThunger/ItemRetriever/blob/3f7541261149df3ce7f2d0c63b25e3aaf20a71b0/ItemRetriever.cs",
+        "raw_url": "https://raw.githubusercontent.com/WheteThunger/ItemRetriever/master/ItemRetriever.cs",
+        "sha": "f74657cb6170d3575974e2ae08b04a5b239f47ce"
+      },
+      "repository": {
+        "full_name": "WheteThunger/ItemRetriever",
+        "name": "ItemRetriever",
+        "html_url": "https://github.com/WheteThunger/ItemRetriever",
+        "description": "Plugins for Rust servers that allows players to build, craft, reload and more using items from external containers",
+        "owner_login": "WheteThunger",
+        "owner_url": "https://github.com/WheteThunger",
+        "default_branch": "master",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2022-07-08T10:41:24Z"
+      },
+      "indexed_at": "2026-12-28T00:34:10.038Z"
+    },
+    {
+      "plugin_name": "OverRoad",
+      "plugin_author": "Russ773",
+      "language": "C#",
+      "file": {
+        "path": "OverRoad.cs",
+        "html_url": "https://github.com/Russ773/Over-Road/blob/fc9453aee1e16323ee1b801e075e264537675755/OverRoad.cs",
+        "raw_url": "https://raw.githubusercontent.com/Russ773/Over-Road/main/OverRoad.cs",
+        "sha": "b911edf1147b05c74d4ad92de4bedc6286b9dd74"
+      },
+      "repository": {
+        "full_name": "Russ773/Over-Road",
+        "name": "Over-Road",
+        "html_url": "https://github.com/Russ773/Over-Road",
+        "description": "Rust (Carbon) plugin: build beside roads and bridge over them, keeping the road itself clear.",
+        "owner_login": "Russ773",
+        "owner_url": "https://github.com/Russ773",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-12-26T20:47:13Z"
+      },
+      "indexed_at": "2026-12-28T00:32:28.043Z"
     },
     {
       "plugin_name": "FastCraft",
