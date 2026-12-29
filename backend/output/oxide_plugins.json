@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T00:36:23.346Z",
+  "generated_at": "2026-12-29T01:38:59.936Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41410,
+  "count": 41414,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,106 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "TakaroConnector",
+      "plugin_author": "gettakaro",
+      "language": "C#",
+      "file": {
+        "path": "games/rust/mod/TakaroConnector.cs",
+        "html_url": "https://github.com/gettakaro/connectors/blob/e7d5215b86d81142a9077c4b2f3df5d18617f14e/games/rust/mod/TakaroConnector.cs",
+        "raw_url": "https://raw.githubusercontent.com/gettakaro/connectors/main/games/rust/mod/TakaroConnector.cs",
+        "sha": "dbb65e42ccefb8e86998fc7ce4c7a0506b13257f"
+      },
+      "repository": {
+        "full_name": "gettakaro/connectors",
+        "name": "connectors",
+        "html_url": "https://github.com/gettakaro/connectors",
+        "description": "Official Takaro game connectors",
+        "owner_login": "gettakaro",
+        "owner_url": "https://github.com/gettakaro",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 1,
+        "created_at": "2026-04-12T06:48:42Z"
+      },
+      "indexed_at": "2026-12-29T01:38:58.233Z"
+    },
+    {
+      "plugin_name": "CopyPaste",
+      "plugin_author": "MrBlue",
+      "language": "C#",
+      "file": {
+        "path": "CopyPaste.cs",
+        "html_url": "https://github.com/MrBlue/CopyPaste/blob/f5e6f873e4fadda790e5694ddfe32694a3d0f832/CopyPaste.cs",
+        "raw_url": "https://raw.githubusercontent.com/MrBlue/CopyPaste/master/CopyPaste.cs",
+        "sha": "d311f22550f1be8c23e3251f0f147093a1c40a25"
+      },
+      "repository": {
+        "full_name": "MrBlue/CopyPaste",
+        "name": "CopyPaste",
+        "html_url": "https://github.com/MrBlue/CopyPaste",
+        "description": null,
+        "owner_login": "MrBlue",
+        "owner_url": "https://github.com/MrBlue",
+        "default_branch": "master",
+        "stargazers_count": 0,
+        "forks_count": 2,
+        "open_issues_count": 1,
+        "created_at": "2024-06-30T20:34:41Z"
+      },
+      "indexed_at": "2026-12-29T01:38:57.685Z"
+    },
+    {
+      "plugin_name": "CopyPaste",
+      "plugin_author": "MONaH-Rasta",
+      "language": "C#",
+      "file": {
+        "path": "CopyPaste.cs",
+        "html_url": "https://github.com/MONaH-Rasta/CopyPaste/blob/e07c2e56b09aad69447128cce2e3f33d52bf0f9c/CopyPaste.cs",
+        "raw_url": "https://raw.githubusercontent.com/MONaH-Rasta/CopyPaste/main/CopyPaste.cs",
+        "sha": "d311f22550f1be8c23e3251f0f147093a1c40a25"
+      },
+      "repository": {
+        "full_name": "MONaH-Rasta/CopyPaste",
+        "name": "CopyPaste",
+        "html_url": "https://github.com/MONaH-Rasta/CopyPaste",
+        "description": "Oxide plugin for Rust. Copy and paste your buildings to save them or move them",
+        "owner_login": "MONaH-Rasta",
+        "owner_url": "https://github.com/MONaH-Rasta",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2024-10-03T19:08:45Z"
+      },
+      "indexed_at": "2026-12-29T01:38:26.254Z"
+    },
+    {
+      "plugin_name": "NextGenPVE",
+      "plugin_author": "Remod-org",
+      "language": "C#",
+      "file": {
+        "path": "NextGenPVE.cs",
+        "html_url": "https://github.com/Remod-org/NextGenPVE/blob/1a338a01df66d8e987493e785040e1e83ae3bfab/NextGenPVE.cs",
+        "raw_url": "https://raw.githubusercontent.com/Remod-org/NextGenPVE/master/NextGenPVE.cs",
+        "sha": "519b08bd1c628b1bd93bf6e66c7f6e6d4bc97d4c"
+      },
+      "repository": {
+        "full_name": "Remod-org/NextGenPVE",
+        "name": "NextGenPVE",
+        "html_url": "https://github.com/Remod-org/NextGenPVE",
+        "description": "Prevent damage to players and objects in a PVE environment",
+        "owner_login": "Remod-org",
+        "owner_url": "https://github.com/Remod-org",
+        "default_branch": "master",
+        "stargazers_count": 7,
+        "forks_count": 0,
+        "open_issues_count": 2,
+        "created_at": "2020-04-15T16:55:04Z"
+      },
+      "indexed_at": "2026-12-29T01:38:11.398Z"
     },
     {
       "plugin_name": "Vanish",
