@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30T23:46:49.586Z",
-  "current_author_index": 532,
+  "last_updated": "2026-12-31T05:41:01.223Z",
+  "current_author_index": 0,
   "processed_authors": {
     "djimbou92": {
       "last_processed": "2026-12-24T13:33:16.574Z",
@@ -1748,48 +1748,48 @@
       "success": true
     },
     "electrikbox": {
-      "last_processed": "2026-12-23T23:02:49.892Z",
+      "last_processed": "2026-12-31T05:37:32.889Z",
       "repositories_found": 1,
       "success": true
     },
     "matbyte-com": {
-      "last_processed": "2026-12-23T23:03:03.638Z",
+      "last_processed": "2026-12-31T05:37:48.853Z",
       "repositories_found": 1,
       "success": true
     },
     "pilate": {
-      "last_processed": "2026-12-23T23:04:17.226Z",
+      "last_processed": "2026-12-31T05:39:07.859Z",
       "repositories_found": 1,
       "success": true
     },
     "RuchirRajOld": {
-      "last_processed": "2026-12-23T23:04:22.657Z",
+      "last_processed": "2026-12-31T05:39:25.097Z",
       "repositories_found": 0,
       "success": true,
       "error": "Skipped - too many repositories (525)"
     },
     "Timestorm": {
-      "last_processed": "2026-12-23T23:04:38.026Z",
+      "last_processed": "2026-12-31T05:39:42.983Z",
       "repositories_found": 0,
       "success": true
     },
     "TheNeo2k": {
-      "last_processed": "2026-12-23T23:05:23.070Z",
+      "last_processed": "2026-12-31T05:40:30.014Z",
       "repositories_found": 1,
       "success": true
     },
     "Buzgero": {
-      "last_processed": "2026-12-23T23:05:26.754Z",
+      "last_processed": "2026-12-31T05:40:33.911Z",
       "repositories_found": 1,
       "success": true
     },
     "lbgcomm": {
-      "last_processed": "2026-12-23T23:05:35.495Z",
+      "last_processed": "2026-12-31T05:40:43.557Z",
       "repositories_found": 1,
       "success": true
     },
     "hixio-mh": {
-      "last_processed": "2026-12-23T23:05:37.619Z",
+      "last_processed": "2026-12-31T05:40:45.778Z",
       "repositories_found": 0,
       "success": true
     },
@@ -1799,17 +1799,17 @@
       "success": true
     },
     "atlasrustservers": {
-      "last_processed": "2026-12-23T23:05:40.527Z",
+      "last_processed": "2026-12-31T05:40:48.812Z",
       "repositories_found": 1,
       "success": true
     },
     "RazoRRustPlugins": {
-      "last_processed": "2026-12-24T05:27:59.720Z",
+      "last_processed": "2026-12-31T05:40:57.046Z",
       "repositories_found": 5,
       "success": true
     },
     "CherrySofts": {
-      "last_processed": "2026-12-24T05:28:01.905Z",
+      "last_processed": "2026-12-31T05:40:59.220Z",
       "repositories_found": 0,
       "success": true
     },
