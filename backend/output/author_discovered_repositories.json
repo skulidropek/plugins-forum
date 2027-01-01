@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T06:17:23.684Z",
+  "generated_at": "2027-01-01T15:03:32.234Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1555,
+  "count": 1556,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -509,6 +509,7 @@
     "Russ773/Bunker",
     "Russ773/Bunker-Android",
     "Russ773/Bunker-Windows",
+    "Russ773/Over-Road",
     "Rust-Haus/OpenAI-Rust-Plugin",
     "Rust-Haus/RustGPT",
     "Rust-Haus/ai-death-feed",
