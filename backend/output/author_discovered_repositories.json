@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T15:03:32.234Z",
+  "generated_at": "2027-01-01T23:44:55.556Z",
   "source": "Author repository discovery from plugin authors",
-  "count": 1556,
+  "count": 1557,
   "repositories": [
     "006mi4/TheAdminpanel-GUI-Rust",
     "0killrest/Other-plugins-rust",
@@ -399,6 +399,7 @@
     "Rahulsinghz/oxideplugins",
     "RaichuTD/AcheivementUnlocker",
     "RaichuTD/CustomMapVehicleVendorFix",
+    "RaichuTD/Oxide.Core",
     "Randactyl/Salvage",
     "RazoR-XXX/https-slivrust-plugin.ru-",
     "RazoR-XXX/rust-template",
