@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T09:02:11.351Z",
+  "generated_at": "2027-01-01T17:11:56.062Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41416,
+  "count": 41419,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,81 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "OxidePlugins",
+      "plugin_author": "its-snapple",
+      "language": "C#",
+      "file": {
+        "path": "src/Carbon.Profiler/src/OxidePlugins.cs",
+        "html_url": "https://github.com/its-snapple/Carbon/blob/bcd49933ff0f7991a0f9b866aa3988843b28ceee/src/Carbon.Profiler/src/OxidePlugins.cs",
+        "raw_url": "https://raw.githubusercontent.com/its-snapple/Carbon/develop/src/Carbon.Profiler/src/OxidePlugins.cs",
+        "sha": "863057e2874c8f5ad72fe8dd425d9628f1874c65"
+      },
+      "repository": {
+        "full_name": "its-snapple/Carbon",
+        "name": "Carbon",
+        "html_url": "https://github.com/its-snapple/Carbon",
+        "description": "Carbon is a self-updating, lightweight, intelligent mod loader for Rust utilizing the latest C# and Harmony for the best performance and stability possible, fully compatible with Oxide.",
+        "owner_login": "its-snapple",
+        "owner_url": "https://github.com/its-snapple",
+        "default_branch": "develop",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-02-15T22:55:50Z"
+      },
+      "indexed_at": "2027-01-01T17:09:51.107Z"
+    },
+    {
+      "plugin_name": "OxidePackage",
+      "plugin_author": "its-snapple",
+      "language": "C#",
+      "file": {
+        "path": "src/Carbon.Components/Carbon.Oxide/src/Package/OxidePackage.cs",
+        "html_url": "https://github.com/its-snapple/Carbon/blob/bcd49933ff0f7991a0f9b866aa3988843b28ceee/src/Carbon.Components/Carbon.Oxide/src/Package/OxidePackage.cs",
+        "raw_url": "https://raw.githubusercontent.com/its-snapple/Carbon/develop/src/Carbon.Components/Carbon.Oxide/src/Package/OxidePackage.cs",
+        "sha": "3f45254e3a2968d52f3c6812b37912efaa16034b"
+      },
+      "repository": {
+        "full_name": "its-snapple/Carbon",
+        "name": "Carbon",
+        "html_url": "https://github.com/its-snapple/Carbon",
+        "description": "Carbon is a self-updating, lightweight, intelligent mod loader for Rust utilizing the latest C# and Harmony for the best performance and stability possible, fully compatible with Oxide.",
+        "owner_login": "its-snapple",
+        "owner_url": "https://github.com/its-snapple",
+        "default_branch": "develop",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-02-15T22:55:50Z"
+      },
+      "indexed_at": "2027-01-01T17:09:50.589Z"
+    },
+    {
+      "plugin_name": "HelloWorld",
+      "plugin_author": "grimslice",
+      "language": "C#",
+      "file": {
+        "path": "plugins/HelloWorld/HelloWorld.cs",
+        "html_url": "https://github.com/grimslice/rust-template/blob/9c0c90f48588f0b86bf8a4bbef676085bbe97312/plugins/HelloWorld/HelloWorld.cs",
+        "raw_url": "https://raw.githubusercontent.com/grimslice/rust-template/main/plugins/HelloWorld/HelloWorld.cs",
+        "sha": "9523a993dfc0b62c93af8d2643f5d75a4c152763"
+      },
+      "repository": {
+        "full_name": "grimslice/rust-template",
+        "name": "rust-template",
+        "html_url": "https://github.com/grimslice/rust-template",
+        "description": null,
+        "owner_login": "grimslice",
+        "owner_url": "https://github.com/grimslice",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2026-07-21T23:02:07Z"
+      },
+      "indexed_at": "2027-01-01T17:09:14.425Z"
     },
     {
       "plugin_name": "CopyPaste",
