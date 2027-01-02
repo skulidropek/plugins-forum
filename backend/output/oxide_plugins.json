@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T17:11:56.062Z",
+  "generated_at": "2027-01-02T16:53:46.403Z",
   "query": "namespace Oxide.Plugins in:file language:C# extension:cs",
-  "count": 41419,
+  "count": 41420,
   "items": [
     {
       "plugin_name": "SimpleScrapShop",
@@ -29681,6 +29681,31 @@
           "html_url": "https://github.com/pedroivorbgrodrigues/hunt/commit/c2d20eaa904704e8499548f4859f1f1fc0283bfd"
         }
       }
+    },
+    {
+      "plugin_name": "Checks",
+      "plugin_author": "dcdustin",
+      "language": "C#",
+      "file": {
+        "path": "examples/Checks.cs",
+        "html_url": "https://github.com/dcdustin/Carbon.Documentation/blob/2529b52b0e192c184f365db7e2ce7e765213ad89/examples/Checks.cs",
+        "raw_url": "https://raw.githubusercontent.com/dcdustin/Carbon.Documentation/main/examples/Checks.cs",
+        "sha": "74c5a455fed22fd0c3a9f947a595da9f3ba83541"
+      },
+      "repository": {
+        "full_name": "dcdustin/Carbon.Documentation",
+        "name": "Carbon.Documentation",
+        "html_url": "https://github.com/dcdustin/Carbon.Documentation",
+        "description": "Carbon and development within Rust modding environment documentation.",
+        "owner_login": "dcdustin",
+        "owner_url": "https://github.com/dcdustin",
+        "default_branch": "main",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "open_issues_count": 0,
+        "created_at": "2025-07-11T18:43:18Z"
+      },
+      "indexed_at": "2027-01-02T16:53:31.198Z"
     },
     {
       "plugin_name": "OxidePlugins",
